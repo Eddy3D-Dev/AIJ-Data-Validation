@@ -1,7 +1,7 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/case.schema.json",
- "schema_version": "2.6.0",
- "data_version": "7ee0afb7cec8197e7edde0e7c282c8e6e9670b7cef003e6aa218c5a536817f48",
+ "schema_version": "2.7.0",
+ "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
  "license": "CC-BY-4.0",
  "id": "K",
  "slug": "case-k",
@@ -443,6 +443,38 @@
   "reference": "raw/cases/case-k/RS_caseK.csv",
   "approach_flow": "raw/cases/case-k/AF_caseK.csv",
   "readme": "raw/cases/case-k/readme_caseK.md"
+ },
+ "source": {
+  "note": "The benchmark's own data files, by the names it published them under: the CSVs, STLs and workbooks of `raw/cases/case-<x>/` (stored with LF line ends), unmodified. Where a validation reads tables the benchmark publishes only inside a workbook or a model (Case D: LF_caseD.xls; Case E: case-e.3dm and LF_caseE.xls), the files derived from them are served beside them, with `derived_from` naming their inputs; scripts/derive_case_d.py and scripts/derive_case_e.py write them. The cleaned, one-frame tables of this API are points.csv, approach_flow.csv and geometry.stl.",
+  "files": [
+   {
+    "name": "AF_caseK.csv",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/K/source/AF_caseK.csv?v=b8a180fb4428",
+    "path": "cases/K/source/AF_caseK.csv",
+    "media_type": "text/csv",
+    "bytes": 1190,
+    "sha256": "b8a180fb44284d49fb8a73f7d5c6473046694f2d6fb95977677c9608c1486ed1"
+   },
+   {
+    "name": "LF_caseK.xlsx",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/K/source/LF_caseK.xlsx?v=1bb93eac07bf",
+    "path": "cases/K/source/LF_caseK.xlsx",
+    "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 182879,
+    "sha256": "1bb93eac07bf245458836a6a7ac79ce9a350e16db2801be3e94333c2f78602cb"
+   },
+   {
+    "name": "RS_caseK.csv",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/K/source/RS_caseK.csv?v=b2d154aedb54",
+    "path": "cases/K/source/RS_caseK.csv",
+    "media_type": "text/csv",
+    "bytes": 14314,
+    "sha256": "b2d154aedb54993b806eaffd4f73361250cc1a5d9da68a8623bb7632a933d55c"
+   }
+  ]
  },
  "render": "https://aij.eddy3d.com/assets/geometry/case-k.png",
  "page": "https://aij.eddy3d.com/cases/case-k/"

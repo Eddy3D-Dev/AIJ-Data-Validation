@@ -1,7 +1,7 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/case.schema.json",
- "schema_version": "2.6.0",
- "data_version": "7ee0afb7cec8197e7edde0e7c282c8e6e9670b7cef003e6aa218c5a536817f48",
+ "schema_version": "2.7.0",
+ "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
  "license": "CC-BY-4.0",
  "id": "C",
  "slug": "case-c",
@@ -514,6 +514,38 @@
   "reference": "raw/cases/case-c/RS_caseC.csv",
   "approach_flow": "raw/cases/case-c/AF_caseC.csv",
   "readme": "raw/cases/case-c/readme_caseC.md"
+ },
+ "source": {
+  "note": "The benchmark's own data files, by the names it published them under: the CSVs, STLs and workbooks of `raw/cases/case-<x>/` (stored with LF line ends), unmodified. Where a validation reads tables the benchmark publishes only inside a workbook or a model (Case D: LF_caseD.xls; Case E: case-e.3dm and LF_caseE.xls), the files derived from them are served beside them, with `derived_from` naming their inputs; scripts/derive_case_d.py and scripts/derive_case_e.py write them. The cleaned, one-frame tables of this API are points.csv, approach_flow.csv and geometry.stl.",
+  "files": [
+   {
+    "name": "AF_caseC.csv",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/C/source/AF_caseC.csv?v=0d100e705141",
+    "path": "cases/C/source/AF_caseC.csv",
+    "media_type": "text/csv",
+    "bytes": 285,
+    "sha256": "0d100e7051414afb4e9b46a4ed84237566d2276d09dbb45e11e3610b5820792c"
+   },
+   {
+    "name": "LF-caseC.xls",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/C/source/LF-caseC.xls?v=be0c7bd18ba0",
+    "path": "cases/C/source/LF-caseC.xls",
+    "media_type": "application/vnd.ms-excel",
+    "bytes": 1165312,
+    "sha256": "be0c7bd18ba0b6bba514bc5f246f11d703055bea1c6029c4b35d229ebd22b7d5"
+   },
+   {
+    "name": "RS_caseC.csv",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/C/source/RS_caseC.csv?v=e10e08551e70",
+    "path": "cases/C/source/RS_caseC.csv",
+    "media_type": "text/csv",
+    "bytes": 33169,
+    "sha256": "e10e08551e700442ee5e117de76afc93b1b386b1e70df62aeeadde2cf0eced8d"
+   }
+  ]
  },
  "render": "https://aij.eddy3d.com/assets/geometry/case-c-2d.png",
  "page": "https://aij.eddy3d.com/cases/case-c/"

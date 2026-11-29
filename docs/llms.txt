@@ -6,9 +6,9 @@
 Base URL: https://aij.eddy3d.com/api
 Fallback (raw files from the repository): https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/main/docs/api
 Repository: https://github.com/Eddy3D-Dev/AIJ-Data-Validation
-Release: 3.11.3 (2026-11-09). This is the latest alias, which always equals the newest release; the frozen copy of 3.11.3 is https://aij.eddy3d.com/api/3.11.3.
+Release: 3.12.0 (2026-11-29). This is the latest alias, which always equals the newest release; the frozen copy of 3.12.0 is https://aij.eddy3d.com/api/3.12.0.
 All releases: https://aij.eddy3d.com/api/versions.json
-API schema version: 2.6.0. Data version (SHA-256 of the served data): 7ee0afb7cec8197e7edde0e7c282c8e6e9670b7cef003e6aa218c5a536817f48.
+API schema version: 2.7.0. Data version (SHA-256 of the served data): fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021.
 Licence: CC-BY-4.0. Data: Kikumoto et al. (2026); the collectors, DOI and requested citation of each case are in cases/{id}.json.
 
 ## How to use this
@@ -153,19 +153,19 @@ Licence: CC-BY-4.0. Data: Kikumoto et al. (2026); the collectors, DOI and reques
   - https://aij.eddy3d.com/api/cases/L/probes.csv?v=abee3cd8c088
   - https://aij.eddy3d.com/api/cases/M/probes.csv?v=877ae498c348
 - cases/{id}/inflow_openfoam.txt (base URL + path, one file per value) — the recommended inlet as OpenFOAM 12 files in one text (0/U, 0/k, 0/epsilon, 0/nut, system/probes with the case's points); the benchmark's data is the measured profile, the inlet is this repository's choice:
-  - https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=08b4a3bd4448
-  - https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=c32ae01f7d37
-  - https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=c11db5477c30
-  - https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=032de3c55e72
-  - https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=bf8f2db5c3b1
-  - https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=8a2b2c54fcbb
-  - https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=71c290c57b9e
-  - https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=444636fc0f47
-  - https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=93c648d3805b
-  - https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=4ac58de3bf92
-  - https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=5292186a727d
-  - https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=894ba765b86f
-  - https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=2f707ce4d6f1
+  - https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=c727e686015e
+  - https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=f8c14df5e12a
+  - https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=d9a4435f10f1
+  - https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=01f7088513d3
+  - https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=85a00eab76e5
+  - https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=1b8adf8647ec
+  - https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=50ded34b0cad
+  - https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=ea566b0ea400
+  - https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=1183c5f5e90d
+  - https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=b1af919614de
+  - https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=605be23299f2
+  - https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=b471653c5b01
+  - https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=bf0c94945eda
 - cases/{id}/validation.json (base URL + path, one file per value) — Eddy3D's scores per engine and run, with figures and the per-point pairs:
   - https://aij.eddy3d.com/api/cases/A/validation.json
   - https://aij.eddy3d.com/api/cases/B/validation.json
@@ -206,6 +206,61 @@ Licence: CC-BY-4.0. Data: Kikumoto et al. (2026); the collectors, DOI and reques
   - https://aij.eddy3d.com/api/cases/K/pairs/openfoam12-realizableKE.csv?v=746a236c4635
   - https://aij.eddy3d.com/api/cases/L/pairs/umf-realizableKE.csv?v=a0aedc557c46
   - https://aij.eddy3d.com/api/cases/M/pairs/openfoam12-realizableKE.csv?v=9ea7d94ddd27
+- cases/{id}/source/{file} (base URL + path, one file per value) — the benchmark's own data files by their published names (CSV, STL, workbooks), unmodified, and for Cases D and E the tables derived from its workbook and model; listed with size and SHA-256 in cases/{id}.json `source`:
+  - https://aij.eddy3d.com/api/cases/A/source/AF_caseA.csv?v=f626460853d8
+  - https://aij.eddy3d.com/api/cases/A/source/LF-caseA.xls?v=44c7af675e25
+  - https://aij.eddy3d.com/api/cases/A/source/RS-caseA.csv?v=f7e3c2479ef4
+  - https://aij.eddy3d.com/api/cases/B/source/AF_caseB.csv?v=c775a3fb8de1
+  - https://aij.eddy3d.com/api/cases/B/source/LF_caseB.xls?v=883c05567059
+  - https://aij.eddy3d.com/api/cases/B/source/RS_caseB.csv?v=3b12e6955e26
+  - https://aij.eddy3d.com/api/cases/C/source/AF_caseC.csv?v=0d100e705141
+  - https://aij.eddy3d.com/api/cases/C/source/LF-caseC.xls?v=be0c7bd18ba0
+  - https://aij.eddy3d.com/api/cases/C/source/RS_caseC.csv?v=e10e08551e70
+  - https://aij.eddy3d.com/api/cases/D/source/AF_caseD.csv?v=742ec32c0f4a
+  - https://aij.eddy3d.com/api/cases/D/source/BD_caseD.stl?v=2acc1f5af0dc
+  - https://aij.eddy3d.com/api/cases/D/source/LF_caseD.xls?v=d8b922d1f9bb
+  - https://aij.eddy3d.com/api/cases/D/source/RS_caseD_S.csv?v=bfc3b6e0834e
+  - https://aij.eddy3d.com/api/cases/D/source/RS_caseD_T.csv?v=8c9db402ab4d
+  - https://aij.eddy3d.com/api/cases/E/source/AF_caseE.csv?v=aa09149c5ad1
+  - https://aij.eddy3d.com/api/cases/E/source/BD_caseE_ac.stl?v=fa91033fee2a
+  - https://aij.eddy3d.com/api/cases/E/source/BD_caseE_bc.stl?v=e0fcbcc5ddb7
+  - https://aij.eddy3d.com/api/cases/E/source/LF_caseE.xls?v=ab461c88fa4e
+  - https://aij.eddy3d.com/api/cases/E/source/MP_caseE.csv?v=a4443494c53d
+  - https://aij.eddy3d.com/api/cases/E/source/RS_caseE.csv?v=ea0e451a5560
+  - https://aij.eddy3d.com/api/cases/E/source/RS_caseE_long.csv?v=72ce00325dfd
+  - https://aij.eddy3d.com/api/cases/F/source/AF_caseF.csv?v=77e9ae53b047
+  - https://aij.eddy3d.com/api/cases/F/source/BD_caseF.stl?v=bc3688f5ed22
+  - https://aij.eddy3d.com/api/cases/F/source/LF_CaseF.xls?v=406482db0812
+  - https://aij.eddy3d.com/api/cases/F/source/MP_caseF.csv?v=89aa6edfcc00
+  - https://aij.eddy3d.com/api/cases/F/source/RS-FO_caseF.csv?v=dde6c2f67953
+  - https://aij.eddy3d.com/api/cases/F/source/RS-WT_caseF.csv?v=b73c1fbb9d62
+  - https://aij.eddy3d.com/api/cases/G/source/AF_caseG.csv?v=890f79910122
+  - https://aij.eddy3d.com/api/cases/G/source/LF_caseG.xls?v=8328cc09234a
+  - https://aij.eddy3d.com/api/cases/G/source/RS_caseG.csv?v=cf5afa7e7880
+  - https://aij.eddy3d.com/api/cases/H/source/AF_caseH.csv?v=bea3ec3ba8c8
+  - https://aij.eddy3d.com/api/cases/H/source/LF_caseH.xlsx?v=5ce495a8216e
+  - https://aij.eddy3d.com/api/cases/H/source/RS_caseH.csv?v=9b8249ebd403
+  - https://aij.eddy3d.com/api/cases/I/source/AF_caseI.csv?v=04ea51e735e0
+  - https://aij.eddy3d.com/api/cases/I/source/LF_caseI.xlsx?v=64eec074ff20
+  - https://aij.eddy3d.com/api/cases/I/source/RS-c_caseI.csv?v=ad58a9e3de99
+  - https://aij.eddy3d.com/api/cases/I/source/RS-w_caseI.csv?v=340002cd719f
+  - https://aij.eddy3d.com/api/cases/J/source/AF_caseJ.csv?v=801464d563db
+  - https://aij.eddy3d.com/api/cases/J/source/BD-ST_caseJ.csv?v=2b053dc304cb
+  - https://aij.eddy3d.com/api/cases/J/source/LF_caseJ.xlsx?v=4ee2d404576f
+  - https://aij.eddy3d.com/api/cases/J/source/RS_caseJ.csv?v=1f08bf8cf001
+  - https://aij.eddy3d.com/api/cases/K/source/AF_caseK.csv?v=b8a180fb4428
+  - https://aij.eddy3d.com/api/cases/K/source/LF_caseK.xlsx?v=1bb93eac07bf
+  - https://aij.eddy3d.com/api/cases/K/source/RS_caseK.csv?v=b2d154aedb54
+  - https://aij.eddy3d.com/api/cases/L/source/AF_caseL.csv?v=fd6092bf906c
+  - https://aij.eddy3d.com/api/cases/L/source/BD_caseL.stl?v=56863d26f56b
+  - https://aij.eddy3d.com/api/cases/L/source/LF_caseL.xlsx?v=97b190d72a2a
+  - https://aij.eddy3d.com/api/cases/L/source/RS_caseL.csv?v=ddde236d69fe
+  - https://aij.eddy3d.com/api/cases/M/source/AF_caseM.csv?v=89d2e965ff99
+  - https://aij.eddy3d.com/api/cases/M/source/BD_caseM.stl?v=6c1a75ffc7a1
+  - https://aij.eddy3d.com/api/cases/M/source/LC_caseM.csv?v=9ad2ef4c4434
+  - https://aij.eddy3d.com/api/cases/M/source/LF_caseM.xlsx?v=c8383b9491a5
+  - https://aij.eddy3d.com/api/cases/M/source/RS-FO_caseM.csv?v=7872f166975f
+  - https://aij.eddy3d.com/api/cases/M/source/RS-WT_caseM.csv?v=9f5aad42e1dd
 - https://aij.eddy3d.com/api/validation.json — every case and engine in one table: status, runs, headline scores
 - https://aij.eddy3d.com/api/geometry.json — every STL of every case in one list: case, configuration, units, frame, bounding box, size, SHA-256
 - https://aij.eddy3d.com/api/geometry.zip — every STL in one archive (each keeps its own case's frame and units: they are not one scene)

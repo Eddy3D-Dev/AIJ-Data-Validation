@@ -45,7 +45,9 @@ import re
 import shutil
 import statistics
 import struct
+import subprocess
 import sys
+import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -86,7 +88,7 @@ REPO_URL = C.REPO_URL
 SITE = C.SITE
 LIVE_BASE = SITE + "/api"         # the unversioned alias: always the newest release
 RAW_BASE = "https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/main/docs/api"
-SCHEMA_VERSION = "2.6.0"
+SCHEMA_VERSION = "2.7.0"
 RELEASE = R.version()             # the repository's release (VERSION); the API names it, it does not set it
 RELEASE_DATE = R.release_date()
 PINNED_BASE = f"{LIVE_BASE}/{RELEASE}"   # this release, frozen: nothing under it changes once the release is tagged
@@ -100,6 +102,13 @@ API_BASE = None          # the URL every document in the tree uses for its own f
 FALLBACK_BASE = None     # the same tree, raw from the repository
 
 CHANGELOG = [
+    {"version": "2.7.0", "date": "2026-11-29", "changes": [
+        "Added: cases/{id}/source/{file}, the benchmark's own data files by the names it published them under (CSVs, STLs, "
+        "workbooks of `raw/cases/case-<x>/`), unmodified, and for Cases D and E the tables a validation reads that the benchmark "
+        "publishes only inside its workbook or model, derived by scripts/derive_case_d.py and scripts/derive_case_e.py. Listed "
+        "in cases/{id}.json `source` (`files`: name, `derived_from` (null for a published file), url, path, media_type, bytes, "
+        "sha256), so a solver's validation reads them from the API without a checkout.",
+    ]},
     {"version": "2.6.0", "date": "2026-11-06", "changes": [
         "Added to cases/{id}/validation.json: `grid_study`, the grid-convergence study of the OpenFOAM fixture (Cases A and E; null "
         "elsewhere): four meshes with every cell edge shrinking by sqrt(2), the scores on each mesh, the method (Roache's grid convergence "
@@ -847,6 +856,7 @@ ENDPOINTS = [
     ("cases/{id}/inflow_openfoam.txt", "text/plain", None, "the recommended inlet as OpenFOAM 12 files in one text (0/U, 0/k, 0/epsilon, 0/nut, system/probes with the case's points); the benchmark's data is the measured profile, the inlet is this repository's choice"),
     ("cases/{id}/validation.json", "application/json", "validation", "Eddy3D's scores per engine and run, with figures and the per-point pairs"),
     ("cases/{id}/pairs/{engine}.csv", "text/csv", None, "per-point measured and modelled values of one engine's runs on the case (columns described by the result's pairs_columns)"),
+    ("cases/{id}/source/{file}", "application/octet-stream", None, "the benchmark's own data files by their published names (CSV, STL, workbooks), unmodified, and for Cases D and E the tables derived from its workbook and model; listed with size and SHA-256 in cases/{id}.json `source`"),
     ("validation.json", "application/json", "validation-summary", "every case and engine in one table: status, runs, headline scores"),
     ("geometry.json", "application/json", "geometry-index", "every STL of every case in one list: case, configuration, units, frame, bounding box, size, SHA-256"),
     ("geometry.zip", "application/zip", None, "every STL in one archive (each keeps its own case's frame and units: they are not one scene)"),
@@ -858,7 +868,9 @@ ENDPOINTS = [
     ("llms.txt", "text/plain", None, "plain-text entry point for agents"),
 ]
 ROOT_ENDPOINTS = {"versions.json"}   # served once, at the unversioned /api/ path, not inside any tree
-MEDIA_TYPES = {".json": "application/json", ".csv": "text/csv", ".stl": "model/stl", ".zip": "application/zip", ".txt": "text/plain"}
+MEDIA_TYPES = {".json": "application/json", ".csv": "text/csv", ".stl": "model/stl", ".zip": "application/zip", ".txt": "text/plain",
+               ".xls": "application/vnd.ms-excel",
+               ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}
 
 WRITTEN = set()          # every file this build wrote into the current tree (relative); anything else there is stale
 DATA_VERSION = None      # set once the data files are written
@@ -971,6 +983,57 @@ def write_csv(rel, header, rows):
 def copy_file(src, rel):
     shutil.copyfile(src, _target(rel))
     return rel
+
+
+def write_bytes(rel, body):
+    with io.open(_target(rel), "wb") as f:
+        f.write(body)
+    return rel
+
+
+# cases/{id}/source/: the benchmark's own data files, so a solver's validation (Eddy3D's fixtures) reads the files the
+# benchmark published by name, from the API, without a checkout. Data only: images, readmes and the .ghx/.dxf/.3dm models
+# are not served, nor this repository's own comparison workbooks (*-eddy3d-prior-comparison.xlsx).
+SOURCE_EXTENSIONS = (".csv", ".stl", ".xls", ".xlsx")
+SOURCE_NOTE = ("The benchmark's own data files, by the names it published them under: the CSVs, STLs and workbooks of "
+               "`raw/cases/case-<x>/` (stored with LF line ends), unmodified. Where a validation reads tables the benchmark "
+               "publishes only inside a workbook or a model (Case D: LF_caseD.xls; Case E: case-e.3dm and LF_caseE.xls), "
+               "the files derived from them are served beside them, with `derived_from` naming their inputs; "
+               "scripts/derive_case_d.py and scripts/derive_case_e.py write them. The cleaned, one-frame tables of this "
+               "API are points.csv, approach_flow.csv and geometry.stl.")
+_DERIVED = {}   # case -> [(name, bytes, derived_from)]: derived once, written into both trees
+
+
+def _derived_source(case, folder):
+    """The files Case D and E's validations read that the benchmark publishes only inside a workbook or a model."""
+    jobs = {"D": ("derive_case_d.py", "LF_caseD.xls", ["LF_caseD.xls"]),
+            "E": ("derive_case_e.py", "", ["case-e.3dm", "LF_caseE.xls"])}
+    if case not in jobs:
+        return []
+    if case not in _DERIVED:
+        script, src, inputs = jobs[case]
+        rel_folder = os.path.relpath(folder, REPO).replace(os.sep, "/")
+        with tempfile.TemporaryDirectory() as out:
+            subprocess.run([sys.executable, os.path.join(REPO, "scripts", script),
+                            os.path.join(folder, src) if src else folder, out], check=True, stdout=subprocess.DEVNULL)
+            _DERIVED[case] = [(n, io.open(os.path.join(out, n), "rb").read(), [f"{rel_folder}/{i}" for i in inputs])
+                              for n in sorted(os.listdir(out))]
+    return _DERIVED[case]
+
+
+def write_source(case, meta):
+    folder = os.path.join(REPO, meta["folder"])
+    files = []
+    for name in sorted(os.listdir(folder)):
+        if os.path.splitext(name)[1].lower() in SOURCE_EXTENSIONS and "-eddy3d-" not in name:
+            rel = copy_file(os.path.join(folder, name), f"cases/{case}/source/{name}")
+            files.append({"name": name, "derived_from": None, **download(rel)})
+    for name, body, derived_from in _derived_source(case, folder):
+        if any(f["name"] == name for f in files):
+            raise SystemExit(f"Case {case}: the derived {name} would shadow the published file of that name")
+        rel = write_bytes(f"cases/{case}/source/{name}", body)
+        files.append({"name": name, "derived_from": derived_from, **download(rel)})
+    return {"note": SOURCE_NOTE, "files": files}
 
 
 def dump(obj):
@@ -1126,7 +1189,7 @@ def compute_data_version():
     are hashed as canonical JSON (sorted keys, no whitespace), so a checkout's line endings cannot move it."""
     entries = []
     for rel in sorted(WRITTEN):
-        if rel.endswith((".csv", ".stl")):
+        if rel.endswith((".csv", ".stl", ".xls", ".xlsx")):
             entries.append(f"api/{rel}\t{_sha256(rel)[0]}")
     for r in sorted({r["results"] for r in RUNS} | {f"grid/{stem}.json" for stem in GRID_STUDIES.values()}):
         with io.open(os.path.join(RESULTS_DIR, r), encoding="utf-8") as f:
@@ -1370,6 +1433,7 @@ def write_case_documents(case, d):
         "citation": C.case(case, meta),
         "files_in_repository": {"folder": f"{REPO_URL}/tree/main/{meta['folder']}", "reference": meta["reference_file"],
                                 "approach_flow": meta["approach_flow_file"], "readme": meta["readme"]},
+        "source": d["source"],
         "render": render_url(case),
         "page": f"{SITE}/cases/{meta['slug']}/",
     })
@@ -1464,6 +1528,9 @@ def write_openapi():
                  "schema": {"type": "string", "enum": list(S.DOCUMENTS)}},
         "slug": {"name": "slug", "in": "path", "required": True, "description": "a submission (a folder under submissions/ in the repository)",
                  "schema": {"type": "string", "pattern": S.SLUG_PATTERN}},
+        "file": {"name": "file", "in": "path", "required": True,
+                 "description": "a file name the case document lists under `source.files` (the benchmark's own name, e.g. RS_caseK.csv)",
+                 "schema": {"type": "string"}},
         "v": {"name": "v", "in": "query", "required": False, "schema": {"type": "string", "pattern": "^[0-9a-f]{12}$"},
               "description": "the file's SHA-256 prefix, as in the URLs the JSON documents give; ignored by the server, it keeps caches from serving a stale copy"},
     }
@@ -1474,6 +1541,7 @@ def write_openapi():
         "cases/{id}/geometry.json": ("getGeometry", "geometry"), "cases/{id}/geometry.stl": ("getGeometryStl", "geometry"),
         "cases/{id}/geometry_{configuration}.stl": ("getGeometryVariantStl", "geometry"),
         "cases/{id}/validation.json": ("getValidation", "validation"), "cases/{id}/pairs/{engine}.csv": ("getPairsCsv", "validation"),
+        "cases/{id}/source/{file}": ("getSourceFile", "points"),
         "validation.json": ("getValidationSummary", "validation"), "geometry.json": ("listGeometry", "geometry"),
         "geometry.zip": ("getGeometryArchive", "geometry"), "schemas/{name}.schema.json": ("getSchema", "discovery"),
         "openapi.json": ("getOpenApi", "discovery"), "llms.txt": ("getLlmsTxt", "discovery"),
@@ -1499,7 +1567,7 @@ def write_openapi():
         op = {"operationId": op_id, "tags": [tag], "summary": desc[0].upper() + desc[1:].split(":")[0],
               "description": desc + (stl_note if media == "model/stl" else ""),
               "responses": {"200": {"description": "OK", "content": {media: body}}, "404": not_found}}
-        ps = [params[p] for p in ("id", "configuration", "engine", "name", "slug") if "{" + p + "}" in path]
+        ps = [params[p] for p in ("id", "configuration", "engine", "name", "slug", "file") if "{" + p + "}" in path]
         if not path.endswith((".json", ".txt")) or path.endswith(".schema.json"):
             ps.append(params["v"])
         if ps:
@@ -3203,7 +3271,7 @@ def verify_alias_matches_release():
             a = f.read()
         with io.open(os.path.join(rel_root, rel), "rb") as f:
             r = f.read()
-        if rel.endswith((".csv", ".stl", ".zip")):
+        if rel.endswith((".csv", ".stl", ".zip", ".xls", ".xlsx")):   # data files: byte-equal in both trees
             if a != r:
                 problems.append(f"{rel} differs between the alias and release {RELEASE}")
         elif rel == "index.json":
@@ -3351,6 +3419,8 @@ def build_tree():
     global DATA_VERSION, COMMUNITY
     # Phase 1: the data files. Their hashes define data_version, which every JSON document carries.
     data = {case: write_data(case) for case in D.CASE_IDS}
+    for case in D.CASE_IDS:   # the benchmark's own files (cases/{id}/source/) are data files too: before data_version
+        data[case]["source"] = write_source(case, D.CASES[case])
     subs = B.submissions()
     for slug, meta, cases in subs:
         for case in cases:

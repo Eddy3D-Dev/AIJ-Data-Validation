@@ -23,6 +23,9 @@ clean/** text=auto eol=lf
 clean/sources/** -text
 # ...except archives, which are binary wherever they live (docs/api/geometry.zip).
 *.zip binary
+# ...and the workbooks cases/{id}/source/ serves as the benchmark published them (docs/api/** is text otherwise).
+*.xls binary
+*.xlsx binary
 
 # Release and build pins: the same bytes on every platform.
 VERSION text eol=lf

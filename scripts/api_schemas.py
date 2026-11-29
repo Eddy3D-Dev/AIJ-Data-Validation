@@ -198,6 +198,14 @@ DOCUMENTS = {
                                                                     "editors_distributors": arr({"type": "string"})}),
         "doi": STR_OR_NULL, "citation_requested": {"type": "string"}, "render": URL, "page": URL,
         "citation": obj(["apa", "bibtex"], {"apa": {"type": "string"}, "bibtex": {"type": "string"}}),
+        "files_in_repository": {"type": "object"},
+        "source": obj(["note", "files"], {
+            "note": {"type": "string"},
+            "files": arr(obj(["name", "derived_from", *DOWNLOAD["required"]], {
+                "name": dict({"type": "string"}, description="the file's name as the benchmark published it (or, derived, as a validation reads it)"),
+                "derived_from": dict({"type": ["array", "null"], "items": {"type": "string"}},
+                                     description="null for a file the benchmark published; else the repository paths it was derived from"),
+                **DOWNLOAD["properties"]}), minItems=1)}),
     }),
     "points": _doc("points", "Point table", "The cleaned measurement table of one case: SI units, one frame, null where not measured.",
                    ["case", "columns", "column_meaning", "n", "points", "units", "frame"], {
