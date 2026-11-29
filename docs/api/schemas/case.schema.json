@@ -530,6 +530,73 @@
      "type": "string"
     }
    }
+  },
+  "files_in_repository": {
+   "type": "object"
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "note",
+    "files"
+   ],
+   "properties": {
+    "note": {
+     "type": "string"
+    },
+    "files": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "derived_from",
+       "url",
+       "path",
+       "media_type",
+       "bytes",
+       "sha256"
+      ],
+      "properties": {
+       "name": {
+        "type": "string",
+        "description": "the file's name as the benchmark published it (or, derived, as a validation reads it)"
+       },
+       "derived_from": {
+        "type": [
+         "array",
+         "null"
+        ],
+        "items": {
+         "type": "string"
+        },
+        "description": "null for a file the benchmark published; else the repository paths it was derived from"
+       },
+       "url": {
+        "type": "string",
+        "format": "uri",
+        "description": "absolute URL; the ?v= query is the file's SHA-256 prefix, so a changed file has a new URL"
+       },
+       "path": {
+        "type": "string",
+        "description": "path below the API base"
+       },
+       "media_type": {
+        "type": "string"
+       },
+       "bytes": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+       }
+      }
+     },
+     "minItems": 1
+    }
+   }
   }
  }
 }

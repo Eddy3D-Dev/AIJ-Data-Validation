@@ -15,6 +15,18 @@ CI fails a change to the served files that does not move it by at least the leve
 `vX.Y.Z` with a GitHub Release when it moves on `main`. The API's own contract has a separate version,
 `schema_version`, with its changelog in `index.json` and on the [API page](https://eddy3d-dev.github.io/AIJ-Data-Validation/api-reference/#versioning-and-changes).
 
+## [3.12.0] - 2026-11-29
+
+### Added
+
+- `cases/{id}/source/{file}`: the benchmark's own data files, by the names it published them under (the CSVs, STLs
+  and workbooks of `raw/cases/case-<x>/`), unmodified, so a solver's validation reads the files it was written against
+  straight from the API, with no checkout. For Cases D and E, whose point tables the benchmark publishes only inside
+  its workbook (`LF_caseD.xls`) or its model and workbook (`case-e.3dm`, `LF_caseE.xls`), the tables a validation reads
+  are derived by `scripts/derive_case_d.py` and `scripts/derive_case_e.py` (the extraction Eddy3D's fixtures are scored
+  with) and served beside them. `cases/{id}.json` lists every file under `source` with its size and SHA-256, and
+  `derived_from` naming a derived file's inputs. API schema 2.7.0.
+
 ## [3.11.3] - 2026-11-09
 
 ### Changed

@@ -1,7 +1,7 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/case.schema.json",
- "schema_version": "2.6.0",
- "data_version": "7ee0afb7cec8197e7edde0e7c282c8e6e9670b7cef003e6aa218c5a536817f48",
+ "schema_version": "2.7.0",
+ "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
  "license": "CC-BY-4.0",
  "id": "E",
  "slug": "case-e",
@@ -481,6 +481,92 @@
   "reference": "raw/cases/case-e/LF_caseE.xls",
   "approach_flow": "raw/cases/case-e/LF_caseE.xls [sheet Inflow]",
   "readme": "raw/cases/case-e/readme_caseE.md"
+ },
+ "source": {
+  "note": "The benchmark's own data files, by the names it published them under: the CSVs, STLs and workbooks of `raw/cases/case-<x>/` (stored with LF line ends), unmodified. Where a validation reads tables the benchmark publishes only inside a workbook or a model (Case D: LF_caseD.xls; Case E: case-e.3dm and LF_caseE.xls), the files derived from them are served beside them, with `derived_from` naming their inputs; scripts/derive_case_d.py and scripts/derive_case_e.py write them. The cleaned, one-frame tables of this API are points.csv, approach_flow.csv and geometry.stl.",
+  "files": [
+   {
+    "name": "LF_caseE.xls",
+    "derived_from": null,
+    "url": "https://aij.eddy3d.com/api/cases/E/source/LF_caseE.xls?v=ab461c88fa4e",
+    "path": "cases/E/source/LF_caseE.xls",
+    "media_type": "application/vnd.ms-excel",
+    "bytes": 132608,
+    "sha256": "ab461c88fa4ea7b5b0d378ff75f325338e51dfa90d160bc2fab8192e2a08261c"
+   },
+   {
+    "name": "AF_caseE.csv",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/AF_caseE.csv?v=aa09149c5ad1",
+    "path": "cases/E/source/AF_caseE.csv",
+    "media_type": "text/csv",
+    "bytes": 239,
+    "sha256": "aa09149c5ad11a15524e040fe5ce3d280be9c0c0d079ae7cdac7af02e659c17c"
+   },
+   {
+    "name": "BD_caseE_ac.stl",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/BD_caseE_ac.stl?v=fa91033fee2a",
+    "path": "cases/E/source/BD_caseE_ac.stl",
+    "media_type": "model/stl",
+    "bytes": 1268605,
+    "sha256": "fa91033fee2afedf4dd064a533eb5c75da242fcfaf0b5d5c41b0252aef00be47"
+   },
+   {
+    "name": "BD_caseE_bc.stl",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/BD_caseE_bc.stl?v=e0fcbcc5ddb7",
+    "path": "cases/E/source/BD_caseE_bc.stl",
+    "media_type": "model/stl",
+    "bytes": 1263012,
+    "sha256": "e0fcbcc5ddb7fb5cb6356f878e324eb33bfad87ec2ae7591ff3678c8b8d19473"
+   },
+   {
+    "name": "MP_caseE.csv",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/MP_caseE.csv?v=a4443494c53d",
+    "path": "cases/E/source/MP_caseE.csv",
+    "media_type": "text/csv",
+    "bytes": 1120,
+    "sha256": "a4443494c53dc7bc062cba3c59402b26c243751c6d2a968605b2f3055bd8f62a"
+   },
+   {
+    "name": "RS_caseE.csv",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/RS_caseE.csv?v=ea0e451a5560",
+    "path": "cases/E/source/RS_caseE.csv",
+    "media_type": "text/csv",
+    "bytes": 24360,
+    "sha256": "ea0e451a5560f91665c8ba81a15f15672ed62dfcafb2d9b5526061af56b8727b"
+   },
+   {
+    "name": "RS_caseE_long.csv",
+    "derived_from": [
+     "raw/cases/case-e/case-e.3dm",
+     "raw/cases/case-e/LF_caseE.xls"
+    ],
+    "url": "https://aij.eddy3d.com/api/cases/E/source/RS_caseE_long.csv?v=72ce00325dfd",
+    "path": "cases/E/source/RS_caseE_long.csv",
+    "media_type": "text/csv",
+    "bytes": 86113,
+    "sha256": "72ce00325dfda25bb2658276302610baa062f819eddba45c602c8cc0329aa138"
+   }
+  ]
  },
  "render": "https://aij.eddy3d.com/assets/geometry/case-e-after.png",
  "page": "https://aij.eddy3d.com/cases/case-e/"
