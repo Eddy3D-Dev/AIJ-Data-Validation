@@ -1,0 +1,188 @@
+{
+ "case": "A",
+ "engine": "staggered-wale-les-a",
+ "units_given": "normalised",
+ "U_ref_m_s": 4.491,
+ "U_ref_meaning": "U_H, the approach speed at the building height H = 0.16 m",
+ "conventions": "velocities and the speed over U_ref, k over U_ref^2 (Cases E, F and G publish ratios already); U, V, W, |U| and the thermistor bracket scored as signed velocities (FAC2's ratio keeps the sign; hit rate D = 0.25, W = 0.05); k by the plain definitions (D = 0.25 only); a thermistor, cup or sonic reading (a mean scalar speed) scored against |U| (vs.vector) and sqrt(|U|^2 + 2k) (vs.scalar), the two ends of its bracket; c* = C/c0 with one detection limit per case, 1e-3 of the largest measured value; theta = (T_floor - T)/(T_floor - T_H) scored like a positive velocity. The same conventions score the served Eddy3D results (docs/validation/method.md).",
+ "value_columns_given": [
+  "U",
+  "V",
+  "W"
+ ],
+ "key_columns_given": [
+  "config",
+  "campaign",
+  "instrument",
+  "run",
+  "wind_direction_deg",
+  "point_id"
+ ],
+ "model_rows": 186,
+ "model_rows_unmatched": 0,
+ "groups": [
+  {
+   "key": "",
+   "group": {},
+   "points_measured": 186,
+   "scores": {
+    "velocity.U": {
+     "Count": 186,
+     "MeanObserved": 0.6348264031048957,
+     "MeanPredicted": 0.7126471638050422,
+     "Fb": -0.11550617779999524,
+     "Nmse": 0.07849125963661599,
+     "Nad": 0.08703985643806647,
+     "Fac2": 0.8440860215053764,
+     "HitRate": 0.6881720430107527,
+     "Mg": 0.8476982492228844,
+     "Vg": 1.8682780968828072,
+     "GeometricPairs": 166,
+     "R": 0.9058031862963501
+    },
+    "velocity.V": {
+     "Count": 186,
+     "MeanObserved": -0.04043331585512722,
+     "MeanPredicted": -0.0348331081291304,
+     "Fb": null,
+     "Nmse": null,
+     "Nad": null,
+     "Fac2": 0.43548387096774194,
+     "HitRate": 0.8494623655913979,
+     "Mg": 1.1013166781652415,
+     "Vg": 2.1119658091213696,
+     "GeometricPairs": 37,
+     "R": 0.9300056707809343
+    },
+    "velocity.W": {
+     "Count": 186,
+     "MeanObserved": 0.0013814965654127857,
+     "MeanPredicted": -0.0024065725228995635,
+     "Fb": null,
+     "Nmse": null,
+     "Nad": null,
+     "Fac2": 0.45161290322580644,
+     "HitRate": 0.8225806451612904,
+     "Mg": 0.905868305640179,
+     "Vg": 2.3443162400070827,
+     "GeometricPairs": 62,
+     "R": 0.7732152236603739
+    },
+    "speed": {
+     "Count": 186,
+     "MeanObserved": 0.6738722238666145,
+     "MeanPredicted": 0.7516735928237668,
+     "Fb": -0.10915309497071073,
+     "Nmse": 0.06259400965287837,
+     "Nad": 0.07567248721071693,
+     "Fac2": 0.9032258064516129,
+     "HitRate": 0.7311827956989247,
+     "Mg": 0.8756105979122826,
+     "Vg": 1.2685167008162048,
+     "GeometricPairs": 186,
+     "R": 0.8944136956847776
+    }
+   },
+   "coverage": {
+    "velocity.U": {
+     "scored": 186,
+     "measured": 186
+    },
+    "velocity.V": {
+     "scored": 186,
+     "measured": 186
+    },
+    "velocity.W": {
+     "scored": 186,
+     "measured": 186
+    },
+    "speed": {
+     "scored": 186,
+     "measured": 186
+    }
+   }
+  }
+ ],
+ "headline": {
+  "U": "velocity.U",
+  "V": "velocity.V",
+  "W": "velocity.W",
+  "|U|": "speed"
+ },
+ "scores": {
+  "velocity.U": {
+   "Count": 186,
+   "MeanObserved": 0.6348264031048957,
+   "MeanPredicted": 0.7126471638050422,
+   "Fb": -0.11550617779999524,
+   "Nmse": 0.07849125963661599,
+   "Nad": 0.08703985643806647,
+   "Fac2": 0.8440860215053764,
+   "HitRate": 0.6881720430107527,
+   "Mg": 0.8476982492228844,
+   "Vg": 1.8682780968828072,
+   "GeometricPairs": 166,
+   "R": 0.9058031862963501
+  },
+  "velocity.V": {
+   "Count": 186,
+   "MeanObserved": -0.04043331585512722,
+   "MeanPredicted": -0.0348331081291304,
+   "Fb": null,
+   "Nmse": null,
+   "Nad": null,
+   "Fac2": 0.43548387096774194,
+   "HitRate": 0.8494623655913979,
+   "Mg": 1.1013166781652415,
+   "Vg": 2.1119658091213696,
+   "GeometricPairs": 37,
+   "R": 0.9300056707809343
+  },
+  "velocity.W": {
+   "Count": 186,
+   "MeanObserved": 0.0013814965654127857,
+   "MeanPredicted": -0.0024065725228995635,
+   "Fb": null,
+   "Nmse": null,
+   "Nad": null,
+   "Fac2": 0.45161290322580644,
+   "HitRate": 0.8225806451612904,
+   "Mg": 0.905868305640179,
+   "Vg": 2.3443162400070827,
+   "GeometricPairs": 62,
+   "R": 0.7732152236603739
+  },
+  "speed": {
+   "Count": 186,
+   "MeanObserved": 0.6738722238666145,
+   "MeanPredicted": 0.7516735928237668,
+   "Fb": -0.10915309497071073,
+   "Nmse": 0.06259400965287837,
+   "Nad": 0.07567248721071693,
+   "Fac2": 0.9032258064516129,
+   "HitRate": 0.7311827956989247,
+   "Mg": 0.8756105979122826,
+   "Vg": 1.2685167008162048,
+   "GeometricPairs": 186,
+   "R": 0.8944136956847776
+  }
+ },
+ "coverage": {
+  "velocity.U": {
+   "scored": 186,
+   "measured": 186
+  },
+  "velocity.V": {
+   "scored": 186,
+   "measured": 186
+  },
+  "velocity.W": {
+   "scored": 186,
+   "measured": 186
+  },
+  "speed": {
+   "scored": 186,
+   "measured": 186
+  }
+ }
+}
