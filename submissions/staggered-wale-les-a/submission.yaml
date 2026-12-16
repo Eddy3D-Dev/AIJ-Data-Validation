@@ -1,0 +1,12 @@
+solver: Staggered finite-volume LES
+version: Case A v2 (driver d9a724e119d3)
+url: https://github.com/ambidextrouslkjd
+author: ambidextrouslkjd
+licence: CC-BY-4.0
+contact: https://github.com/ambidextrouslkjd
+inlet: Measured U and longitudinal RMS profiles. Synthetic Fourier fluctuations in all three components, residual variance split 60/40 between lateral and vertical, u-w correlation parameter -0.35 with wall taper. Tangential components imposed in ghost cells.
+mesh: 80 x 64 x 48 staggered Cartesian cells at tunnel scale, 10 mm horizontal spacing, 4 to 10 mm vertical. Domain x from -0.24 to 0.56 m, y from -0.32 to 0.32 m, height 0.4 m.
+turbulence_model: WALE Cw 0.325 with cube root of cell volume. Reichardt smooth-wall stress with second-layer sampling, bounded tangential damping. Superbee, pressure projection.
+compute: CPU, 5 OpenMP threads. 4000 steps of 0.0005 s, discard 800 steps then sample every fifth step. 640 samples per location.
+units: normalised
+notes: Wind along +x. H 0.16 m, Uref 4.491 m/s, Re_H 24000 per catalogue. Trilinear sampling with reflection averaging across y=0 and reversal of V. Development case with prior reference comparisons. Short sampling, confined domain and eight cells across the building. No grid convergence claim. Values only, solver source private.
