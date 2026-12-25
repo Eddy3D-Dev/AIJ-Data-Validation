@@ -1,13 +1,13 @@
 ---
-title: "OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12"
+title: "OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer)"
 parent: "Community results"
 nav_order: 8
 has_children: false
 generated: true
-description: "OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12: a community submission scored against the AIJ cases by this repository's build."
+description: "OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer): a community submission scored against the AIJ cases by this repository's build."
 ---
 
-# OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12
+# OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer)
 
 {: .note }
 This is the repository's own worked example (Eddy3D's Case A OpenFOAM probes, copied from the served pairs). It shows the pipeline; it is not a community result.

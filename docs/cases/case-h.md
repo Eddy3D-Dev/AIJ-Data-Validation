@@ -41,7 +41,11 @@ Isolated 1:1:2 building with an ethylene point source on the floor behind it: ve
 | OpenLB | <span class="label label-yellow status">pending</span> | — | — | — |
 | FluidX3D | <span class="label label-yellow status">pending</span> | — | — | — |
 | ML surrogate | <span class="label label-yellow status">pending</span> | — | — | — |
+| OpenFOAM 12 ([eddy3d-of12-measured-inlet]({{ '/community/eddy3d-of12-measured-inlet/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.12 … +0.95 | 0.31 … 0.65 |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | -0.01 … +0.95 | 0.30 … 0.68 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-h/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

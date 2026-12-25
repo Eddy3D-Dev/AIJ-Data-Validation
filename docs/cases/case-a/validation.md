@@ -139,12 +139,12 @@ Every score is over the same 65 points.
 
 | Rank | Run | Source | Hit rate, $$U$$ | Hit rate, $$V$$ | Hit rate, $$W$$ | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate | FAC2 | R | $$R^2$$ |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-mesh2x-measured-inlet]({{ '/community/eddy3d-of12-mesh2x-measured-inlet/' | relative_url }})) | community | 0.651 | 0.887 | **0.833** | 0.677 | **0.762** | 0.603 | **+0.900** | **0.819** |
-| 2 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.613 | **0.903** | **0.833** | 0.667 | 0.754 | **0.613** | +0.891 | 0.805 |
-| 3 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-measured-inlet]({{ '/community/eddy3d-of12-measured-inlet/' | relative_url }})) | community | 0.624 | 0.876 | 0.828 | 0.667 | 0.749 | 0.610 | +0.894 | 0.810 |
-| 4 | OpenFOAM pimpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-sst-urans]({{ '/community/eddy3d-of12-sst-urans/' | relative_url }})) | community | **0.683** | 0.817 | 0.699 | **0.720** | 0.730 | 0.590 | +0.877 | 0.782 |
+| 1 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-mesh2x-measured-inlet]({{ '/community/eddy3d-of12-mesh2x-measured-inlet/' | relative_url }})) | community | 0.651 | 0.887 | **0.833** | 0.677 | **0.762** | 0.603 | **+0.900** | **0.819** |
+| 2 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.613 | **0.903** | **0.833** | 0.667 | 0.754 | **0.613** | +0.891 | 0.805 |
+| 3 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-measured-inlet]({{ '/community/eddy3d-of12-measured-inlet/' | relative_url }})) | community | 0.624 | 0.876 | 0.828 | 0.667 | 0.749 | 0.610 | +0.894 | 0.810 |
+| 4 | OpenFOAM 12 pimpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-sst-urans]({{ '/community/eddy3d-of12-sst-urans/' | relative_url }})) | community | **0.683** | 0.817 | 0.699 | **0.720** | 0.730 | 0.590 | +0.877 | 0.782 |
 | 5 | OpenFOAM 12 | Eddy3D | 0.586 | 0.892 | 0.801 | 0.634 | 0.728 | 0.610 | +0.891 | 0.805 |
-| 6 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([example-openfoam12]({{ '/community/example-openfoam12/' | relative_url }})) | example submission | 0.586 | 0.892 | 0.801 | 0.634 | 0.728 | 0.610 | +0.891 | 0.805 |
+| 6 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([example-openfoam12]({{ '/community/example-openfoam12/' | relative_url }})) | example submission | 0.586 | 0.892 | 0.801 | 0.634 | 0.728 | 0.610 | +0.891 | 0.805 |
 | 7 | FluidX3D | Eddy3D | 0.452 | 0.618 | 0.441 | 0.554 | 0.516 | 0.462 | +0.717 | 0.546 |
 | 8 | OpenLB | Eddy3D | 0.376 | 0.661 | 0.559 | 0.409 | 0.501 | 0.353 | +0.728 | 0.538 |
 {: .scores }

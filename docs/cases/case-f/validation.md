@@ -146,8 +146,8 @@ The modelled $$\lvert\mathbf{U}\rvert$$ is the lower bound. $$\sqrt{\lvert\mathb
 | Rank | Run | Source | Hit rate, $$\sqrt{\lvert\mathbf{U}\rvert^2 + 2k}$$ | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate | FAC2 | R | $$R^2$$ |
 |---|---|---|---|---|---|---|---|---|
 | 1 | OpenFOAM 12 · literal | Eddy3D | **0.846** | 0.547 | **0.696** | **0.963** | **+0.895** | **0.807** |
-| 2 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.659 | **0.582** | 0.621 | 0.934 | +0.866 | 0.755 |
-| 3 | OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer) ([eddy3d-of14]({{ '/community/eddy3d-of14/' | relative_url }})) | community | 0.659 | 0.544 | 0.602 | 0.944 | +0.865 | 0.754 |
+| 2 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.659 | **0.582** | 0.621 | 0.934 | +0.866 | 0.755 |
+| 3 | OpenFOAM 14 foamRun, incompressibleFluid (Eddy3D Outdoor case writer) ([eddy3d-of14]({{ '/community/eddy3d-of14/' | relative_url }})) | community | 0.659 | 0.544 | 0.602 | 0.944 | +0.865 | 0.754 |
 | 4 | OpenFOAM 12 · agl | Eddy3D | 0.624 | 0.431 | 0.527 | 0.934 | +0.886 | 0.787 |
 {: .scores }
 

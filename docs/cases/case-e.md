@@ -44,7 +44,11 @@ Real district in Niigata at 1:250, before and after a 60 m high-rise and two 18 
 | OpenLB | <span class="label label-grey status">not comparable</span> | — | — | — |
 | FluidX3D | <span class="label label-yellow status">pending</span> | — | — | — |
 | ML surrogate | <span class="label label-green status">scored</span> | Wind tunnel | +0.23 … +0.43 | 0.22 … 0.84 |
+| OpenFOAM 12 ([eddy3d-of12-casee-refined-mesh]({{ '/community/eddy3d-of12-casee-refined-mesh/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.70 … +0.88 | 0.76 … 0.95 |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.71 … +0.86 | 0.69 … 0.95 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-e/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

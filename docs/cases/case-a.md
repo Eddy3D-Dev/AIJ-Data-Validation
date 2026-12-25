@@ -41,7 +41,13 @@ Isolated 1:1:2 building, velocity field (split-fibre hot wire).
 | OpenLB | <span class="label label-green status">scored</span> | Wind tunnel | +0.16 … +0.80 | 0.00 … 0.65 |
 | FluidX3D | <span class="label label-green status">scored</span> | Wind tunnel | +0.59 … +0.85 | 0.22 … 0.60 |
 | ML surrogate | <span class="label label-green status">scored</span> | Wind tunnel | -0.13 … +0.43 | 0.26 … 0.62 |
+| OpenFOAM 12 ([eddy3d-of12-measured-inlet]({{ '/community/eddy3d-of12-measured-inlet/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.41 … +0.96 | 0.34 … 0.87 |
+| OpenFOAM 12 ([eddy3d-of12-mesh2x-measured-inlet]({{ '/community/eddy3d-of12-mesh2x-measured-inlet/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.46 … +0.96 | 0.35 … 0.88 |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.39 … +0.96 | 0.36 … 0.87 |
+| OpenFOAM 12 ([eddy3d-of12-sst-urans]({{ '/community/eddy3d-of12-sst-urans/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.63 … +0.95 | 0.36 … 0.82 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-a/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

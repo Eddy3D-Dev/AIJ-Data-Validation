@@ -197,7 +197,7 @@ The tracer goes downwind: the model\'s mean over the points turned 180° about t
 | 1 | OpenFOAM 12 · $$\mathrm{Sc_t}$$ 0.3 | Eddy3D | **0.267** | **0.133** | **0.733** | 0.400 | 0.067 | **0.133** | **0.289** | **0.322** | **+0.513** | **0.300** |
 | 2 | OpenFOAM 12 · $$\mathrm{Sc_t}$$ 0.5 | Eddy3D | **0.267** | **0.133** | **0.733** | 0.400 | 0.067 | **0.133** | **0.289** | **0.322** | +0.487 | 0.282 |
 | 3 | OpenFOAM 12 · $$\mathrm{Sc_t}$$ 0.7 | Eddy3D | **0.267** | **0.133** | **0.733** | 0.400 | 0.067 | **0.133** | **0.289** | 0.311 | +0.478 | 0.278 |
-| 4 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.133 | **0.133** | 0.667 | **0.533** | **0.133** | 0.067 | 0.278 | 0.311 | +0.467 | 0.255 |
+| 4 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.133 | **0.133** | 0.667 | **0.533** | **0.133** | 0.067 | 0.278 | 0.311 | +0.467 | 0.255 |
 {: .scores }
 
 All runs scored by `validation/score_submissions.py`. Ranked by mean hit rate (VDI 3783) over the tasks; bold: best per column. Not ranked: the ML surrogate (no point ids) and negative controls. Community rows are self-reported ([Validate your own solver]({{ '/byos/' | relative_url }})).

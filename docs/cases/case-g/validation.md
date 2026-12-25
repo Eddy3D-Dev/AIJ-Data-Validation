@@ -161,7 +161,7 @@ The arm nearest the 28 values says which library crown the belt resembles. The m
 | 3 | OpenFOAM 12 · conifer | Eddy3D | 0.179 | 0.071 | 0.286 | 0.179 | **0.917** | **+0.423** | **0.190** |
 | 4 | OpenFOAM 12 · open-field | Eddy3D | **0.250** | 0.000 | 0.000 | 0.083 | 0.512 | +0.164 | 0.058 |
 | 5 | OpenFOAM 12 · pine | Eddy3D | 0.143 | 0.000 | 0.036 | 0.060 | 0.905 | +0.403 | 0.180 |
-| 6 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.071 | 0.036 | 0.071 | 0.060 | 0.762 | +0.332 | 0.110 |
+| 6 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.071 | 0.036 | 0.071 | 0.060 | 0.762 | +0.332 | 0.110 |
 {: .scores }
 
 All runs scored by `validation/score_submissions.py`. Ranked by mean hit rate (VDI 3783) over the tasks; bold: best per column. Not ranked: the ML surrogate (no point ids) and negative controls. Community rows are self-reported ([Validate your own solver]({{ '/byos/' | relative_url }})).

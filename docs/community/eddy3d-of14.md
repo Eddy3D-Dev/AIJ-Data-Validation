@@ -1,13 +1,13 @@
 ---
-title: "OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer) 14"
+title: "OpenFOAM 14 foamRun, incompressibleFluid (Eddy3D Outdoor case writer)"
 parent: "Community results"
 nav_order: 7
 has_children: false
 generated: true
-description: "OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer) 14: a community submission scored against the AIJ cases by this repository's build."
+description: "OpenFOAM 14 foamRun, incompressibleFluid (Eddy3D Outdoor case writer): a community submission scored against the AIJ cases by this repository's build."
 ---
 
-# OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer) 14
+# OpenFOAM 14 foamRun, incompressibleFluid (Eddy3D Outdoor case writer)
 
 Self-reported inputs, scored by this repository's build ([method]({{ '/validation/method/' | relative_url }})). The submitted values are under [`submissions/eddy3d-of14/`](https://github.com/Eddy3D-Dev/AIJ-Data-Validation/tree/main/submissions/eddy3d-of14) and served as [`/api/submissions/eddy3d-of14.json`]({{ '/api/submissions/eddy3d-of14.json' | relative_url }}).
 
