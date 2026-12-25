@@ -147,7 +147,8 @@ The modelled $$\lvert\mathbf{U}\rvert$$ is the lower bound. $$\sqrt{\lvert\mathb
 |---|---|---|---|---|---|---|---|---|
 | 1 | OpenFOAM 12 · literal | Eddy3D | **0.846** | 0.547 | **0.696** | **0.963** | **+0.895** | **0.807** |
 | 2 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.659 | **0.582** | 0.621 | 0.934 | +0.866 | 0.755 |
-| 3 | OpenFOAM 12 · agl | Eddy3D | 0.624 | 0.431 | 0.527 | 0.934 | +0.886 | 0.787 |
+| 3 | OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer) ([eddy3d-of14]({{ '/community/eddy3d-of14/' | relative_url }})) | community | 0.659 | 0.544 | 0.602 | 0.944 | +0.865 | 0.754 |
+| 4 | OpenFOAM 12 · agl | Eddy3D | 0.624 | 0.431 | 0.527 | 0.934 | +0.886 | 0.787 |
 {: .scores }
 
 All runs scored by `validation/score_submissions.py`. Ranked by mean hit rate (VDI 3783) over the tasks; bold: best per column. Not ranked: the ML surrogate (no point ids) and negative controls. Community rows are self-reported ([Validate your own solver]({{ '/byos/' | relative_url }})).

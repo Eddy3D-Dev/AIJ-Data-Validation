@@ -1,7 +1,7 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/submissions.schema.json",
  "schema_version": "2.7.0",
- "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
+ "data_version": "822ad26b5065b5275a8ca1c13ea7e22a72e6932065372df6b6c5fd774d139d00",
  "license": "CC-BY-4.0",
  "description": "Every solver submitted under submissions/ in the repository, scored by this build from the values it gave at the published points (cases/{id}/probes.csv). The inputs are self-reported; the scoring is this repository's, the same metrics and conventions as Eddy3D's results in validation.json. A submission scores the points it gave: `coverage` says how many of the measured points that is.",
  "how_to_submit": "https://aij.eddy3d.com/byos/",
@@ -1808,6 +1808,139 @@
    ],
    "submission_url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans.json",
    "page": "https://aij.eddy3d.com/community/eddy3d-of12-sst-urans/"
+  },
+  {
+   "slug": "eddy3d-of14",
+   "solver": "OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer)",
+   "version": "14",
+   "author": "Sustainable Urban Systems Lab",
+   "url": "https://openfoam.org",
+   "example": false,
+   "inlet": "the tunnel's own tabulated inflow (the workbook's Inflow sheet), 10 m/s at 500 m",
+   "turbulence_model": "realizable k-epsilon, nutMaxCoeff 1.5e8",
+   "ml_description": null,
+   "cases": [
+    {
+     "case": "F",
+     "title": "Case F — Shinjuku district",
+     "status": "scored",
+     "headline": [
+      {
+       "label": "default.field.wd337.5: √(|U|²+2k)",
+       "score": "default.field.wd337.5/vs.scalar",
+       "Count": 13,
+       "R": 0.8509677653009653,
+       "Fac2": 1.0,
+       "Fb": 0.009261566579752184,
+       "HitRate": 0.5384615384615384,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "default.field.wd337.5: |U|",
+       "score": "default.field.wd337.5/vs.vector",
+       "Count": 13,
+       "R": 0.8282423896602991,
+       "Fac2": 0.9230769230769231,
+       "Fb": 0.16998216470180164,
+       "HitRate": 0.38461538461538464,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "default.wind_tunnel.wd337.5: √(|U|²+2k)",
+       "score": "default.wind_tunnel.wd337.5/vs.scalar",
+       "Count": 13,
+       "R": 0.927403184139469,
+       "Fac2": 1.0,
+       "Fb": -0.01224116845157798,
+       "HitRate": 0.6153846153846154,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "default.wind_tunnel.wd337.5: |U|",
+       "score": "default.wind_tunnel.wd337.5/vs.vector",
+       "Count": 13,
+       "R": 0.9186443665367663,
+       "Fac2": 0.9230769230769231,
+       "Fb": 0.14691584612569392,
+       "HitRate": 0.46153846153846156,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "h20.wind_tunnel.wd337.5: √(|U|²+2k)",
+       "score": "h20.wind_tunnel.wd337.5/vs.scalar",
+       "Count": 13,
+       "R": 0.754476788924529,
+       "Fac2": 0.9230769230769231,
+       "Fb": 0.001425997371949759,
+       "HitRate": 0.7692307692307693,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "h20.wind_tunnel.wd337.5: |U|",
+       "score": "h20.wind_tunnel.wd337.5/vs.vector",
+       "Count": 13,
+       "R": 0.7512739586827386,
+       "Fac2": 0.9230769230769231,
+       "Fb": 0.09707740184783749,
+       "HitRate": 0.6153846153846154,
+       "coverage": {
+        "scored": 13,
+        "measured": 13
+       }
+      },
+      {
+       "label": "h5.wind_tunnel.wd337.5: √(|U|²+2k)",
+       "score": "h5.wind_tunnel.wd337.5/vs.scalar",
+       "Count": 7,
+       "R": 0.9538933133337408,
+       "Fac2": 1.0,
+       "Fb": 0.013785944461577835,
+       "HitRate": 0.7142857142857143,
+       "coverage": {
+        "scored": 7,
+        "measured": 7
+       }
+      },
+      {
+       "label": "h5.wind_tunnel.wd337.5: |U|",
+       "score": "h5.wind_tunnel.wd337.5/vs.vector",
+       "Count": 7,
+       "R": 0.9356813790303156,
+       "Fac2": 0.8571428571428571,
+       "Fb": 0.1929784291192297,
+       "HitRate": 0.7142857142857143,
+       "coverage": {
+        "scored": 7,
+        "measured": 7
+       }
+      }
+     ],
+     "values": {
+      "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of14/F.csv?v=b192ac81be50",
+      "path": "submissions/eddy3d-of14/F.csv",
+      "media_type": "text/csv",
+      "bytes": 3879,
+      "sha256": "b192ac81be5002640e504874d3497e69d0d3a493238095ca05f0d61dabf018fe"
+     }
+    }
+   ],
+   "submission_url": "https://aij.eddy3d.com/api/submissions/eddy3d-of14.json",
+   "page": "https://aij.eddy3d.com/community/eddy3d-of14/"
   },
   {
    "slug": "example-openfoam12",

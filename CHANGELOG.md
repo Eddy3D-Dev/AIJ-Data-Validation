@@ -15,6 +15,14 @@ CI fails a change to the served files that does not move it by at least the leve
 `vX.Y.Z` with a GitHub Release when it moves on `main`. The API's own contract has a separate version,
 `schema_version`, with its changelog in `index.json` and on the [API page](https://eddy3d-dev.github.io/AIJ-Data-Validation/api-reference/#versioning-and-changes).
 
+## [3.13.0] - 2026-12-25
+
+### Added
+
+- `submissions/eddy3d-of14`: Case F (wind from NNW) solved by Eddy3D on OpenFOAM 14, scored beside the runs already served. It
+  repeats the OpenFOAM 12 run with the eddy-viscosity cap lifted (`eddy3d-of12-nutcap-lifted`): at the 9 m plane the scalar speed
+  has R 0.927 (0.928 there), FAC2 1.00 and FB −0.01 for both. The served OpenFOAM 12 run of 2026-10-18 keeps the cap and is unchanged.
+
 ## [3.12.0] - 2026-11-29
 
 ### Added
