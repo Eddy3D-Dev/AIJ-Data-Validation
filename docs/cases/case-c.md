@@ -43,7 +43,10 @@ description: "Case C — 3 × 3 block array: 3 x 3 array of 0.20 m cubes, centre
 | OpenLB | <span class="label label-grey status">not comparable</span> | — | — | — |
 | FluidX3D | <span class="label label-yellow status">pending</span> | — | — | — |
 | ML surrogate | <span class="label label-green status">scored</span> | Wind tunnel | +0.07 … +0.21 | 0.44 … 0.88 |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.73 … +0.92 | 0.57 … 0.99 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-c/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

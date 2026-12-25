@@ -100,7 +100,7 @@ Notes:
 
 | Rank | Run | Source | Hit rate, $$U$$ | Hit rate, $$V$$ | Hit rate, $$W$$ | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate, $$k$$ | Hit rate, $$c^\ast$$ | Hit rate, $$\theta$$ | Hit rate | FAC2 | R | $$R^2$$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | **0.532** | **0.814** | **0.762** | **0.547** | **0.285** | 0.445 | **0.994** | **0.625** | 0.574 | **+0.545** | **0.458** |
+| 1 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | **0.532** | **0.814** | **0.762** | **0.547** | **0.285** | 0.445 | **0.994** | **0.625** | 0.574 | **+0.545** | **0.458** |
 | 2 | OpenFOAM 12 (UMF) · $$\mathrm{Sc_t}$$ 0.3 | Eddy3D | 0.506 | 0.747 | **0.762** | 0.515 | 0.244 | **0.468** | 0.985 | 0.604 | **0.586** | +0.519 | 0.455 |
 | 3 | OpenFOAM 12 (UMF) · $$\mathrm{Sc_t}$$ 0.5 | Eddy3D | 0.506 | 0.747 | **0.762** | 0.515 | 0.244 | 0.387 | 0.985 | 0.592 | 0.575 | +0.514 | 0.448 |
 | 4 | OpenFOAM 12 (UMF) · $$\mathrm{Sc_t}$$ 0.7 | Eddy3D | 0.506 | 0.747 | **0.762** | 0.515 | 0.244 | 0.358 | 0.985 | 0.588 | 0.563 | +0.511 | 0.444 |

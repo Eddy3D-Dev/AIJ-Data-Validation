@@ -1,13 +1,13 @@
 ---
-title: "OpenFOAM pimpleFoam (Eddy3D Outdoor case writer) 12"
+title: "OpenFOAM 12 pimpleFoam (Eddy3D Outdoor case writer)"
 parent: "Community results"
 nav_order: 6
 has_children: false
 generated: true
-description: "OpenFOAM pimpleFoam (Eddy3D Outdoor case writer) 12: a community submission scored against the AIJ cases by this repository's build."
+description: "OpenFOAM 12 pimpleFoam (Eddy3D Outdoor case writer): a community submission scored against the AIJ cases by this repository's build."
 ---
 
-# OpenFOAM pimpleFoam (Eddy3D Outdoor case writer) 12
+# OpenFOAM 12 pimpleFoam (Eddy3D Outdoor case writer)
 
 Self-reported inputs, scored by this repository's build ([method]({{ '/validation/method/' | relative_url }})). The submitted values are under [`submissions/eddy3d-of12-sst-urans/`](https://github.com/Eddy3D-Dev/AIJ-Data-Validation/tree/main/submissions/eddy3d-of12-sst-urans) and served as [`/api/submissions/eddy3d-of12-sst-urans.json`]({{ '/api/submissions/eddy3d-of12-sst-urans.json' | relative_url }}).
 

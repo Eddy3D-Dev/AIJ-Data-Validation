@@ -124,8 +124,9 @@ submissions/my-solver/
 Run step 7 once more, then open a pull request that adds the folder. CI scores it again in the pinned build (the result
 is a file under `validation/results/submissions/`), the API serves it as `/api/submissions/<slug>.json`, and the
 [Community results]({{ '/community/' | relative_url }}) page gets a row, labelled *self-reported, scored by this
-repository's CI*. Eddy3D's own results stay on the [Validation]({{ '/validation/' | relative_url }}) page: a submission
-is scored by the same code but is not one of them. See [CONTRIBUTING.md](https://github.com/Eddy3D-Dev/AIJ-Data-Validation/blob/main/CONTRIBUTING.md)
+repository's CI*. Each case you scored lists the run too: marked *community* below Eddy3D's engines on the case's page, and
+on the leaderboard of its Validation page. Eddy3D's own results stay on the
+[Validation]({{ '/validation/' | relative_url }}) page: a submission is scored by the same code but is not one of them. See [CONTRIBUTING.md](https://github.com/Eddy3D-Dev/AIJ-Data-Validation/blob/main/CONTRIBUTING.md)
 for the rules of a pull request; the example `submissions/example-openfoam12/` is the layout to copy.
 
 ## What is not scored

@@ -41,7 +41,10 @@ description: "Case L — 9 x 14 cube array, line source, non-isothermal: 14 rows
 | OpenLB | <span class="label label-yellow status">pending</span> | — | — | — |
 | FluidX3D | <span class="label label-yellow status">pending</span> | — | — | — |
 | ML surrogate | <span class="label label-yellow status">pending</span> | — | — | — |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.00 … +0.94 | 0.20 … 1.00 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-l/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

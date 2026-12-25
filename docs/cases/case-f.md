@@ -41,7 +41,13 @@ Shinjuku sub-centre, Tokyo, November 1978: 1:800 tunnel (thermistor, 5 / 9 / 20 
 | OpenLB | <span class="label label-yellow status">pending</span> | — | — | — |
 | FluidX3D | <span class="label label-yellow status">pending</span> | — | — | — |
 | ML surrogate | <span class="label label-yellow status">pending</span> | — | — | — |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.75 … +0.95 | 0.86 … 1.00 |
+| OpenFOAM 12 ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Field | +0.83 … +0.85 | 0.85 … 1.00 |
+| OpenFOAM 14 ([eddy3d-of14]({{ '/community/eddy3d-of14/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Wind tunnel | +0.75 … +0.95 | 0.86 … 1.00 |
+| OpenFOAM 14 ([eddy3d-of14]({{ '/community/eddy3d-of14/' | relative_url }})) | <span class="label label-green status">scored</span> <span class="label label-grey">community</span> | Field | +0.83 … +0.85 | 0.92 … 1.00 |
 {: .scores }
+
+*Community* rows are self-reported runs, scored by this repository's build. Their ranges are over every score of a run, the engines' over their headline scores. To compare runs, use the [leaderboard]({{ '/cases/case-f/validation/' | relative_url }}#leaderboard): it ranks the runs on the same quantities.
 
 {: .warning-title }
 > Before you compare

@@ -1,13 +1,13 @@
 ---
-title: "OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12"
+title: "OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer)"
 parent: "Community results"
 nav_order: 4
 has_children: false
 generated: true
-description: "OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12: a community submission scored against the AIJ cases by this repository's build."
+description: "OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer): a community submission scored against the AIJ cases by this repository's build."
 ---
 
-# OpenFOAM simpleFoam (Eddy3D Outdoor case writer) 12
+# OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer)
 
 Self-reported inputs, scored by this repository's build ([method]({{ '/validation/method/' | relative_url }})). The submitted values are under [`submissions/eddy3d-of12-mesh2x-measured-inlet/`](https://github.com/Eddy3D-Dev/AIJ-Data-Validation/tree/main/submissions/eddy3d-of12-mesh2x-measured-inlet) and served as [`/api/submissions/eddy3d-of12-mesh2x-measured-inlet.json`]({{ '/api/submissions/eddy3d-of12-mesh2x-measured-inlet.json' | relative_url }}).
 

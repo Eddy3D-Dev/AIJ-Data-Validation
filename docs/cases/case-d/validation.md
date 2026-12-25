@@ -99,7 +99,7 @@ Status: <span class="label label-green status">scored</span>
 | Rank | Run | Source | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate, $$\sqrt{\lvert\mathbf{U}\rvert^2 + 2k}$$ | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate | FAC2 | R | $$R^2$$ |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | OpenFOAM 12 | Eddy3D | **0.515** | **0.621** | **0.576** | **0.571** | 0.791 | +0.829 | 0.687 |
-| 2 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.485 | 0.611 | 0.566 | 0.554 | **0.825** | **+0.836** | **0.700** |
+| 2 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | 0.485 | 0.611 | 0.566 | 0.554 | **0.825** | **+0.836** | **0.700** |
 {: .scores }
 
 All runs scored by `validation/score_submissions.py`. Ranked by mean hit rate (VDI 3783) over the tasks; bold: best per column. Not ranked: the ML surrogate (no point ids) and negative controls. Community rows are self-reported ([Validate your own solver]({{ '/byos/' | relative_url }})).

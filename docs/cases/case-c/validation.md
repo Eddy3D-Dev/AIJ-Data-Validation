@@ -135,7 +135,7 @@ Status: <span class="label label-green status">scored</span>
 
 | Rank | Run | Source | Hit rate, $$\sqrt{\lvert\mathbf{U}\rvert^2 + 2k}$$ | Hit rate, $$\lvert\mathbf{U}\rvert$$ | Hit rate | FAC2 | R | $$R^2$$ |
 |---|---|---|---|---|---|---|---|---|
-| 1 | OpenFOAM simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | **0.700** | 0.431 | **0.565** | 0.847 | **+0.858** | **0.739** |
+| 1 | OpenFOAM 12 simpleFoam (Eddy3D Outdoor case writer) ([eddy3d-of12-nutcap-lifted]({{ '/community/eddy3d-of12-nutcap-lifted/' | relative_url }})) | community | **0.700** | 0.431 | **0.565** | 0.847 | **+0.858** | **0.739** |
 | 2 | OpenFOAM 12 | Eddy3D | 0.688 | **0.436** | 0.562 | **0.850** | +0.853 | 0.730 |
 {: .scores }
 
