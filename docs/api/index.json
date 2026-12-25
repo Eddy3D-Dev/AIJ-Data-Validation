@@ -1,31 +1,31 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/index.schema.json",
  "schema_version": "2.7.0",
- "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
+ "data_version": "822ad26b5065b5275a8ca1c13ea7e22a72e6932065372df6b6c5fd774d139d00",
  "license": "CC-BY-4.0",
  "name": "AIJ UWE — cleaned data API",
  "description": "Static JSON/CSV/STL endpoints for the Architectural Institute of Japan Urban Wind Environment benchmark (Cases A-M) and Eddy3D's validation against it. Every file is a plain HTTP GET; nothing is computed on request.",
  "base_url": "https://aij.eddy3d.com/api",
  "tree": "latest",
- "release_base_url": "https://aij.eddy3d.com/api/3.12.0",
+ "release_base_url": "https://aij.eddy3d.com/api/3.13.0",
  "versions_url": "https://aij.eddy3d.com/api/versions.json",
  "fallback_base_url": "https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/main/docs/api",
  "fallback_note": "the same files, served raw from the repository's main branch (use when the Pages site is not reachable)",
  "repository": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation",
  "site": "https://aij.eddy3d.com",
  "versions": {
-  "release": "3.12.0",
+  "release": "3.13.0",
   "schema": "2.7.0",
-  "data": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
-  "clean_manifest": "3.12.0"
+  "data": "822ad26b5065b5275a8ca1c13ea7e22a72e6932065372df6b6c5fd774d139d00",
+  "clean_manifest": "3.13.0"
  },
  "release": {
-  "version": "3.12.0",
-  "date": "2026-11-29",
-  "tag": "v3.12.0",
-  "url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/releases/tag/v3.12.0",
-  "base_url": "https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/v3.12.0/docs/api/3.12.0",
-  "changelog": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/blob/v3.12.0/CHANGELOG.md"
+  "version": "3.13.0",
+  "date": "2026-12-25",
+  "tag": "v3.13.0",
+  "url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/releases/tag/v3.13.0",
+  "base_url": "https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/v3.13.0/docs/api/3.13.0",
+  "changelog": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/blob/v3.13.0/CHANGELOG.md"
  },
  "compatibility": "Semantic versioning, twice. `versions.release` versions what is served (MAJOR: a file, field or column renamed or removed, or a unit or frame changed; MINOR: something added; PATCH: a value corrected). Every release is also a frozen copy of the whole API under `/api/<release>/` whose files never change (`release_base_url`; all releases in versions.json), and the unversioned /api/ paths always equal the newest release: pin an analysis to a release by using that release's base URL. `schema_version` versions this JSON contract: within a major version it only adds new fields, endpoints and runs, clients must ignore fields they do not know, and a field is renamed or removed only in a new major version, which the changelog names. `data_version` is a fingerprint: the SHA-256 of the served data.",
  "caching": "GitHub Pages sends JSON with a 10-minute max-age and CSV and ZIP files with a 186-day max-age. Every download URL therefore carries ?v=<first 12 hex digits of the file's SHA-256>: the server ignores the query, and a changed file gets a new URL. Fetch the JSON documents for the current URLs; check downloads against `sha256`.",
@@ -329,19 +329,19 @@
    "schema": null,
    "templated": true,
    "urls": [
-    "https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=c727e686015e",
-    "https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=f8c14df5e12a",
-    "https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=d9a4435f10f1",
-    "https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=01f7088513d3",
-    "https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=85a00eab76e5",
-    "https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=1b8adf8647ec",
-    "https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=50ded34b0cad",
-    "https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=ea566b0ea400",
-    "https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=1183c5f5e90d",
-    "https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=b1af919614de",
-    "https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=605be23299f2",
-    "https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=b471653c5b01",
-    "https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=bf0c94945eda"
+    "https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=76f9bb49dcef",
+    "https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=d04dedadf085",
+    "https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=0cd337089906",
+    "https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=0efa28fe8f7a",
+    "https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=2801b1a36e31",
+    "https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=eb007ac35aba",
+    "https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=ed9181ab46a0",
+    "https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=ad3394da178e",
+    "https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=7414567c1c56",
+    "https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=2614043bd4e8",
+    "https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=baf754a17678",
+    "https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=5a2cd807c794",
+    "https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=5502de9b73fc"
    ]
   },
   {
@@ -516,6 +516,7 @@
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-mesh2x-measured-inlet.json",
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted.json",
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans.json",
+    "https://aij.eddy3d.com/api/submissions/eddy3d-of14.json",
     "https://aij.eddy3d.com/api/submissions/example-openfoam12.json"
    ]
   },
@@ -545,6 +546,7 @@
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted/L.csv?v=56a0918b8c4b",
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted/M.csv?v=6fd56831269c",
     "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans/A.csv?v=98a4d275b3f2",
+    "https://aij.eddy3d.com/api/submissions/eddy3d-of14/F.csv?v=b192ac81be50",
     "https://aij.eddy3d.com/api/submissions/example-openfoam12/A.csv?v=4eec5b1fe73a"
    ]
   },
@@ -605,18 +607,18 @@
  ],
  "files": [
   {
-   "url": "https://aij.eddy3d.com/api/cases.json?v=d9c83d481997",
+   "url": "https://aij.eddy3d.com/api/cases.json?v=d07444d3a721",
    "path": "cases.json",
    "media_type": "application/json",
    "bytes": 39894,
-   "sha256": "d9c83d4819971b541cefc3ba71a06be016bdd7835aa96cd14b0f2aec910054b8"
+   "sha256": "d07444d3a7219a29cf16189b7244bf09921af2d1cf2c41129d11674918df900c"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/A.json?v=7cd4914df624",
+   "url": "https://aij.eddy3d.com/api/cases/A.json?v=f2745ac627e6",
    "path": "cases/A.json",
    "media_type": "application/json",
    "bytes": 15793,
-   "sha256": "7cd4914df624f9da8c28bba80cecc80ff4723fa2954708f6eeda3efaa39a07d4"
+   "sha256": "f2745ac627e603c40df6b9ccbd16b6f49cfb5f0dfa6ba33efcbb302d2bbfb229"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/A/approach_flow.csv?v=2f3b37fa8e43",
@@ -626,11 +628,11 @@
    "sha256": "2f3b37fa8e43e307e807a5114bf2a8b2ad3ea6396cb17d6adc112663b69ea19f"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/A/geometry.json?v=585623b0c3ec",
+   "url": "https://aij.eddy3d.com/api/cases/A/geometry.json?v=e9dc04868526",
    "path": "cases/A/geometry.json",
    "media_type": "application/json",
    "bytes": 2153,
-   "sha256": "585623b0c3ec7ff6b908a0e6e5f39874fe5e07ce52640bf1ffc4d54361b2567a"
+   "sha256": "e9dc04868526528e0049fc5d1a0af2fdf6abc235cbe2b3fa239d1fcb249a72f2"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/A/geometry.stl?v=89acdfbbff84",
@@ -647,11 +649,11 @@
    "sha256": "1f12524ea1b3f0395f8b22dd1bdaeebf62dc437e9756de28c5340e63c1447179"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=c727e686015e",
+   "url": "https://aij.eddy3d.com/api/cases/A/inflow_openfoam.txt?v=76f9bb49dcef",
    "path": "cases/A/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 27526,
-   "sha256": "c727e686015edd3464a81a37be0f69a357cb9c201dece3b656ae737aa3fdc3e1"
+   "sha256": "76f9bb49dcef1bb74b7541653569be0ba020f09750b4c41383cd4561ae1e5586"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/A/pairs/fluidx3d.csv?v=fb16be8c5800",
@@ -689,11 +691,11 @@
    "sha256": "a46201996b22620e9ceae7ac558d8bafc44f3ac3ed7073c2efca70bc57ad5239"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/A/points.json?v=ef33dbf0d2fe",
+   "url": "https://aij.eddy3d.com/api/cases/A/points.json?v=581b50efbc32",
    "path": "cases/A/points.json",
    "media_type": "application/json",
    "bytes": 58464,
-   "sha256": "ef33dbf0d2feb23524e95aa476e0939ba1beacfa33dd5e45b3cd0482eabb8841"
+   "sha256": "581b50efbc32199dbb13df9514d945832d955e4a7cbdeb8a70df311c4accdf30"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/A/probes.csv?v=b2a57394ad1d",
@@ -724,18 +726,18 @@
    "sha256": "f7e3c2479ef4edb07731ee41c47b12b68e3e10f021c429ec9c9dddda3e8781ad"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/A/validation.json?v=2c4d0d3f6b03",
+   "url": "https://aij.eddy3d.com/api/cases/A/validation.json?v=d1e1d31a64bc",
    "path": "cases/A/validation.json",
    "media_type": "application/json",
    "bytes": 58165,
-   "sha256": "2c4d0d3f6b0327341726c1be6412db6c1d5404fe79fe8397e91e4b99456ecae6"
+   "sha256": "d1e1d31a64bce56415be50951003d807a73aff3bd8b0096f6ae36d017214602e"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/B.json?v=f67329491678",
+   "url": "https://aij.eddy3d.com/api/cases/B.json?v=c222c770ec49",
    "path": "cases/B.json",
    "media_type": "application/json",
    "bytes": 14681,
-   "sha256": "f67329491678ba4965f0681476a7a4a285a777815b1540e5267b5d41b434010c"
+   "sha256": "c222c770ec4980c32a7f69852cd45d7be7a488c0a186754af7a156997ece63bc"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/B/approach_flow.csv?v=126a620f5698",
@@ -745,11 +747,11 @@
    "sha256": "126a620f56983e720ad25d3678369754477837fcc8d04bfdba2c5eaffc93f200"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/B/geometry.json?v=c853eb2468bf",
+   "url": "https://aij.eddy3d.com/api/cases/B/geometry.json?v=d316dbbf805b",
    "path": "cases/B/geometry.json",
    "media_type": "application/json",
    "bytes": 2158,
-   "sha256": "c853eb2468bf6488b0a7d34136846a365a7ac172f04f91d7191a8fbe5cd985cf"
+   "sha256": "d316dbbf805b60635b14f35b279f32afdd571e80e06941931fbc352f38b461e0"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/B/geometry.stl?v=e6de70eeb17d",
@@ -759,11 +761,11 @@
    "sha256": "e6de70eeb17dfa4d7312223dc3dcc58e996e2573b37fb77d7820b52b7bca354b"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=f8c14df5e12a",
+   "url": "https://aij.eddy3d.com/api/cases/B/inflow_openfoam.txt?v=d04dedadf085",
    "path": "cases/B/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 31918,
-   "sha256": "f8c14df5e12af632125102324ca69b07c9423ca4d4393290809ce208fc2eea07"
+   "sha256": "d04dedadf085fa7127acdfc9f797d7d8f4067954f50ff7d5479ba7d995428b3c"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/B/pairs/fluidx3d.csv?v=c4af803fd09e",
@@ -801,11 +803,11 @@
    "sha256": "dec97c21217ae3886005264dca7096205c23bf80fb07320c80f66e238716f390"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/B/points.json?v=6297cc39bcb8",
+   "url": "https://aij.eddy3d.com/api/cases/B/points.json?v=06ba13390ed4",
    "path": "cases/B/points.json",
    "media_type": "application/json",
    "bytes": 68349,
-   "sha256": "6297cc39bcb85c5e962fa976f6528505613597203a9deec2bc515169b1e75745"
+   "sha256": "06ba13390ed44db4aa584750ab0136a2eff3809055de32dc0fb1bff591833ea6"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/B/probes.csv?v=025b8113dcde",
@@ -836,18 +838,18 @@
    "sha256": "3b12e6955e2681fcab0591deaf960c5833e47b8fc4a42b1ba0a44007309ac4b8"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/B/validation.json?v=65540a6ec92a",
+   "url": "https://aij.eddy3d.com/api/cases/B/validation.json?v=24207af8a0c9",
    "path": "cases/B/validation.json",
    "media_type": "application/json",
    "bytes": 45763,
-   "sha256": "65540a6ec92a0255ba635604379f0cdb5958a998c4afeb99bede01cc606a3147"
+   "sha256": "24207af8a0c98965189438b272e73ace38768df0f291b74faabc53ed8f4aa962"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/C.json?v=c5f679eb179f",
+   "url": "https://aij.eddy3d.com/api/cases/C.json?v=9d64cb894611",
    "path": "cases/C.json",
    "media_type": "application/json",
    "bytes": 19068,
-   "sha256": "c5f679eb179f79a50eee60095bada0440b0100abfe3c72da25c8fb80aca21d45"
+   "sha256": "9d64cb8946118aa504ee48764af9c315a750758ea73e2637547eedc5371883f1"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/C/approach_flow.csv?v=98849731e877",
@@ -857,11 +859,11 @@
    "sha256": "98849731e877fe940be821a1aa18469c8d4b94a5e54fd1e23c19f9337c39ea2a"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/C/geometry.json?v=0159389dad76",
+   "url": "https://aij.eddy3d.com/api/cases/C/geometry.json?v=80c0ce9f048c",
    "path": "cases/C/geometry.json",
    "media_type": "application/json",
    "bytes": 7864,
-   "sha256": "0159389dad7676b97d6502971ac20a4060cd9907cb140ea535483751abf30152"
+   "sha256": "80c0ce9f048c6a65a8de57234bc235bda841853b3fadef3cd67e995225292aad"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/C/geometry.stl?v=b8c31c57c453",
@@ -885,11 +887,11 @@
    "sha256": "ac92c8ed427cf8f16d5ce9839449dad4bc5cc96c6690e90586b7a7f703652d13"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=d9a4435f10f1",
+   "url": "https://aij.eddy3d.com/api/cases/C/inflow_openfoam.txt?v=0cd337089906",
    "path": "cases/C/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 121541,
-   "sha256": "d9a4435f10f1e71c4da8101713b0818d628d45ffb01a84e1915719adc6162794"
+   "sha256": "0cd337089906c75092aa0b7bc7776d94e6ac9eaa2c2812034ca37b291ae976f6"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/C/pairs/ml-surrogate.csv?v=6a2b60658913",
@@ -913,11 +915,11 @@
    "sha256": "7448f0ceae37f076ba00da6b542797d81e9edd92fdecc7b49dd6813577550a80"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/C/points.json?v=b58466e78882",
+   "url": "https://aij.eddy3d.com/api/cases/C/points.json?v=c306311b9f18",
    "path": "cases/C/points.json",
    "media_type": "application/json",
    "bytes": 212824,
-   "sha256": "b58466e78882afae8221356afc078702f2d222ecf3aa045d1a933d88552623fb"
+   "sha256": "c306311b9f18c6281fef1316313ec303ed0784b99dea8eb7bf3ba2ada7e48826"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/C/probes.csv?v=5b794e8356f0",
@@ -948,18 +950,18 @@
    "sha256": "e10e08551e700442ee5e117de76afc93b1b386b1e70df62aeeadde2cf0eced8d"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/C/validation.json?v=914d0f4c1e62",
+   "url": "https://aij.eddy3d.com/api/cases/C/validation.json?v=b8589d1d2c99",
    "path": "cases/C/validation.json",
    "media_type": "application/json",
    "bytes": 41796,
-   "sha256": "914d0f4c1e62d03afa1deab68961c2b7e108acbd87c64228c2cd7dc7ce8a79de"
+   "sha256": "b8589d1d2c99bfdb98819cde7e983d2385119bdc7456ac74c925f794267c10d3"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/D.json?v=2d396cc2f8b5",
+   "url": "https://aij.eddy3d.com/api/cases/D.json?v=fe90d5b2e9e3",
    "path": "cases/D.json",
    "media_type": "application/json",
    "bytes": 18989,
-   "sha256": "2d396cc2f8b5d358b39bf4913a30fad0567dc4e0a4ab214658e48fbdb2a38dd0"
+   "sha256": "fe90d5b2e9e3e4f53842271d222963ba05308e36c5779d5a1e4fbacedfba3a14"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/D/approach_flow.csv?v=c8239428b9b9",
@@ -969,11 +971,11 @@
    "sha256": "c8239428b9b9ae37e33a2b35226b2519ebf6ae9fa5d1f3b3f8ea0733ae6da5dc"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/D/geometry.json?v=62c82b784afd",
+   "url": "https://aij.eddy3d.com/api/cases/D/geometry.json?v=805b6732b5ec",
    "path": "cases/D/geometry.json",
    "media_type": "application/json",
    "bytes": 13254,
-   "sha256": "62c82b784afd979ab5db2dbf209f2e46740244a02f3aac99a1caa1287d7a1b7c"
+   "sha256": "805b6732b5ecc660234bb86a20dd0e04fdda954202beec1b3f2c5e3668760b8e"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/D/geometry.stl?v=531895531271",
@@ -983,11 +985,11 @@
    "sha256": "5318955312711ea5419c67d2a8fe6c28868f9bce02ce9e3661e9a79228d6f257"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=01f7088513d3",
+   "url": "https://aij.eddy3d.com/api/cases/D/inflow_openfoam.txt?v=0efa28fe8f7a",
    "path": "cases/D/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 34585,
-   "sha256": "01f7088513d357f4bb900dc773282e0cb8c4e5e1c0c5bf4fc3de79e3993f85b8"
+   "sha256": "0efa28fe8f7a277c7d83a9ba3c5402d5310abbcbd645ff371368f37c250679cb"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/D/pairs/ml-surrogate.csv?v=9dd71c9ce66b",
@@ -1011,11 +1013,11 @@
    "sha256": "596246341e73398b75fb76c9eebfab38d34e4c2dcf161a8c6e3f7c7d5e1ee570"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/D/points.json?v=b307e5b46e96",
+   "url": "https://aij.eddy3d.com/api/cases/D/points.json?v=6b5fbbf1daed",
    "path": "cases/D/points.json",
    "media_type": "application/json",
    "bytes": 85032,
-   "sha256": "b307e5b46e96c37cd45534763f26931469f10b90db5cc0db9b26b0ffaad30191"
+   "sha256": "6b5fbbf1daedec8e0b12fbd554421879040420a4d3444619a23679e8d7fe111d"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/D/probes.csv?v=4617e9e0d4e1",
@@ -1060,18 +1062,18 @@
    "sha256": "8c9db402ab4d0a381302eadc6d847560855ed86f680c45887ac6e614ccd10a50"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/D/validation.json?v=a54fa04cb568",
+   "url": "https://aij.eddy3d.com/api/cases/D/validation.json?v=3140bf66fb52",
    "path": "cases/D/validation.json",
    "media_type": "application/json",
    "bytes": 23028,
-   "sha256": "a54fa04cb568c70c174aec465ecec6c83bf39723f180e6187353e8b0c12d4f1a"
+   "sha256": "3140bf66fb52eef9147d75748fe66ce00e9ffef329608147cc599fe3e9a6e924"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/E.json?v=8719e0ce5a30",
+   "url": "https://aij.eddy3d.com/api/cases/E.json?v=2216f7ac546e",
    "path": "cases/E.json",
    "media_type": "application/json",
    "bytes": 19253,
-   "sha256": "8719e0ce5a30c59d6305b3e33732eefd48565250bda30dd5882b10aae63fc5a6"
+   "sha256": "2216f7ac546ec37608f354f180181e7cbaf331a35ce28dcbbb019bb5a7da78c1"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/E/approach_flow.csv?v=4971944cd8e9",
@@ -1081,11 +1083,11 @@
    "sha256": "4971944cd8e9e09965961f6fd54627806708c04899f49b96df2f0efa229c4170"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/E/geometry.json?v=6b0c89877716",
+   "url": "https://aij.eddy3d.com/api/cases/E/geometry.json?v=a84375f121ec",
    "path": "cases/E/geometry.json",
    "media_type": "application/json",
    "bytes": 3932,
-   "sha256": "6b0c898777164601f74d995106b1b9eae52d32a9042610b69675e0501af6b57e"
+   "sha256": "a84375f121ec9edf8f0894f0fe0b3ce917d831589f0b6d788df8471a47b51253"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/E/geometry.stl?v=c29624fdae6d",
@@ -1109,11 +1111,11 @@
    "sha256": "86803f6aa566697b75728d97b42f89d4c2d95bfda73a89974ee70802662d566a"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=85a00eab76e5",
+   "url": "https://aij.eddy3d.com/api/cases/E/inflow_openfoam.txt?v=2801b1a36e31",
    "path": "cases/E/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 267345,
-   "sha256": "85a00eab76e5d2e0dbf41344a5f7e8e7361e35d48b6602662afe243040bf850d"
+   "sha256": "2801b1a36e316f5f6ff219354dd5a34237b6fa389e295c91538280cf6a2d7798"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/E/pairs/ml-surrogate.csv?v=90b71f5762aa",
@@ -1137,11 +1139,11 @@
    "sha256": "e6e89432e706de1b807258178150dfa0376f19caa558d2c7f8106778422c11d8"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/E/points.json?v=b238fba233e9",
+   "url": "https://aij.eddy3d.com/api/cases/E/points.json?v=9afe4946761c",
    "path": "cases/E/points.json",
    "media_type": "application/json",
    "bytes": 619525,
-   "sha256": "b238fba233e96d33e5d09cae9d234b3cf5a2b61b840c2545ac075615b1a531f2"
+   "sha256": "9afe4946761c846a81b925115f1d13fd70408815a18d3792189a49369341d9eb"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/E/probes.csv?v=e248607ca6fe",
@@ -1200,18 +1202,18 @@
    "sha256": "72ce00325dfda25bb2658276302610baa062f819eddba45c602c8cc0329aa138"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/E/validation.json?v=1d49fea2c515",
+   "url": "https://aij.eddy3d.com/api/cases/E/validation.json?v=35245c13bdae",
    "path": "cases/E/validation.json",
    "media_type": "application/json",
    "bytes": 40081,
-   "sha256": "1d49fea2c515d4eeffa86f6eb8ba0ef7051ba4b96cbfee22d90cccf156658d20"
+   "sha256": "35245c13bdae272fd5c1cb8ffb2e9c10314a2db403952b45f35b09d7ce94ed0a"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/F.json?v=dc60798cbc3f",
+   "url": "https://aij.eddy3d.com/api/cases/F.json?v=8c39196af355",
    "path": "cases/F.json",
    "media_type": "application/json",
    "bytes": 26121,
-   "sha256": "dc60798cbc3fcdeb0cfc0c52d53badfade270cb3f1e73e2592475354185612d7"
+   "sha256": "8c39196af355e3cf4e33ee29b9c36f3279579d07c0d09647e82621a1320ee592"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/F/approach_flow.csv?v=66aefe558a82",
@@ -1221,11 +1223,11 @@
    "sha256": "66aefe558a82a5e35b569f68bef7411d360266a82fdce773367458d0a6ef0f5f"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/F/geometry.json?v=98351e043567",
+   "url": "https://aij.eddy3d.com/api/cases/F/geometry.json?v=2adc95f71a12",
    "path": "cases/F/geometry.json",
    "media_type": "application/json",
    "bytes": 2858,
-   "sha256": "98351e04356777b7edd5564ea7f8e0c19302d1f3cb9da03bd66f24d67b8a9cd2"
+   "sha256": "2adc95f71a129b1dc1c34cae11464d85224bee7bffbbee60204c4ed1ea5149c2"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/F/geometry.stl?v=8799740aa324",
@@ -1235,11 +1237,11 @@
    "sha256": "8799740aa324b9494a3962197ebaa82bc3f3f8ddce138e9d2777bc9cd7660c0c"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=1b8adf8647ec",
+   "url": "https://aij.eddy3d.com/api/cases/F/inflow_openfoam.txt?v=eb007ac35aba",
    "path": "cases/F/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 54480,
-   "sha256": "1b8adf8647ec85a897aa3098bb77a56bd08e8f9364a85bd813e5817a08c64d0e"
+   "sha256": "eb007ac35aba5cf3e811f7179fc727bd95f17a3da22007b4b89d5ff8e7a7e94d"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/F/pairs/openfoam12-realizableKE.csv?v=e81e010859e6",
@@ -1256,11 +1258,11 @@
    "sha256": "09b109e58dd39fb744e69de7adab7df216762c2bfa49fbabe4b94b2a7fbe543a"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/F/points.json?v=fca489a51a40",
+   "url": "https://aij.eddy3d.com/api/cases/F/points.json?v=e0760a5c7071",
    "path": "cases/F/points.json",
    "media_type": "application/json",
    "bytes": 130024,
-   "sha256": "fca489a51a40f3c6f8a2551da14fe2cc959a9a0bf4971691ef773a45b7588d1e"
+   "sha256": "e0760a5c707164437375043b0543f822319395616463c76a438f747a0cce9c79"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/F/probes.csv?v=d7dbd73343b9",
@@ -1312,18 +1314,18 @@
    "sha256": "b73c1fbb9d621aaf7020fecb4a8f984f8658891cf94acb708409276ddcfc65be"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/F/validation.json?v=dd05843d44ab",
+   "url": "https://aij.eddy3d.com/api/cases/F/validation.json?v=9b3a965f3852",
    "path": "cases/F/validation.json",
    "media_type": "application/json",
    "bytes": 33748,
-   "sha256": "dd05843d44ab8c29ce2d6b7b8052849fb169b0617b287f81d370ac7a3ea33d8d"
+   "sha256": "9b3a965f38520e10c412b555ce7af03a25d964c08763bdafd63aa73747497bf6"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/G.json?v=128a34d5bdaa",
+   "url": "https://aij.eddy3d.com/api/cases/G.json?v=03ee32c12a6a",
    "path": "cases/G.json",
    "media_type": "application/json",
    "bytes": 18553,
-   "sha256": "128a34d5bdaad1007650112ecbfddbe3e0ce80452cc9fff324c4c28727d8b685"
+   "sha256": "03ee32c12a6aeb89c920a8fb64f7c9ae41e615ea8b38474a05575017d3040bf7"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/G/approach_flow.csv?v=45a11857cdf9",
@@ -1333,11 +1335,11 @@
    "sha256": "45a11857cdf9f7b02d4bf81103178099cebe416b53d20741255da7064f97ff40"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/G/geometry.json?v=ae281e8b78e1",
+   "url": "https://aij.eddy3d.com/api/cases/G/geometry.json?v=4685577e3c55",
    "path": "cases/G/geometry.json",
    "media_type": "application/json",
    "bytes": 2587,
-   "sha256": "ae281e8b78e16fe8befcd53e1a38ca8dfd8c825ff02af4e8ef9d1226f00298f1"
+   "sha256": "4685577e3c55bb87bd1597294186525d9f0ac7aaf3ce6a5973799241e1777135"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/G/geometry.stl?v=09d23c794155",
@@ -1347,11 +1349,11 @@
    "sha256": "09d23c79415538941986395e14fc0da1cae5326d2bcd53a773c811dedf9b5692"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=50ded34b0cad",
+   "url": "https://aij.eddy3d.com/api/cases/G/inflow_openfoam.txt?v=ed9181ab46a0",
    "path": "cases/G/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 7409,
-   "sha256": "50ded34b0cad044bed272a8ce59a6cd506eb9b3b31c16e7e6ed8efdaa66d2e14"
+   "sha256": "ed9181ab46a077c99bdedfa1c5933c654e80d8b5c6f227057597fcb34dc5e02b"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/G/pairs/openfoam12-realizableKE.csv?v=fda9fe2f217e",
@@ -1368,11 +1370,11 @@
    "sha256": "914883bf7fec7e7c3a0345a57694b2b14edf34e6d2786e9083b9459fe4737e19"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/G/points.json?v=7226096d7310",
+   "url": "https://aij.eddy3d.com/api/cases/G/points.json?v=53ff176213c4",
    "path": "cases/G/points.json",
    "media_type": "application/json",
    "bytes": 9224,
-   "sha256": "7226096d7310aa3281a625137495554d1fa0cc8d0211b6f0cf058491283c1513"
+   "sha256": "53ff176213c4afc726dfefe32a51288298ed2860585c066825fe82100043782e"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/G/probes.csv?v=219c5a86d3e8",
@@ -1403,18 +1405,18 @@
    "sha256": "cf5afa7e7880c06528e3d5beb828aa10fe885bd79f44210d6ec6352ac7de3165"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/G/validation.json?v=e55ad0bcdae7",
+   "url": "https://aij.eddy3d.com/api/cases/G/validation.json?v=597ab3af9b12",
    "path": "cases/G/validation.json",
    "media_type": "application/json",
    "bytes": 50985,
-   "sha256": "e55ad0bcdae70cace191a5e430b99488ef006ee8e9aad4e65c439491d90b14f2"
+   "sha256": "597ab3af9b124cd63eb8171aee63d7e349f36c83b6e155f0d774612b41e150da"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/H.json?v=9a8ced921c3e",
+   "url": "https://aij.eddy3d.com/api/cases/H.json?v=fcf0fd416b36",
    "path": "cases/H.json",
    "media_type": "application/json",
    "bytes": 17913,
-   "sha256": "9a8ced921c3eab8a28bc68400afeac4168383fa19af019a02786b703ad28cb3a"
+   "sha256": "fcf0fd416b3637dc117b37f2d7db35fdaf37eebc7dc387273481a64c963ea522"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/H/approach_flow.csv?v=ce516d4054a5",
@@ -1424,11 +1426,11 @@
    "sha256": "ce516d4054a526799b327372e30e954b2adf59658c9b6eb25b2f76cf792225b0"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/H/geometry.json?v=ec39f4fd25a7",
+   "url": "https://aij.eddy3d.com/api/cases/H/geometry.json?v=5bb343ac4f20",
    "path": "cases/H/geometry.json",
    "media_type": "application/json",
    "bytes": 2453,
-   "sha256": "ec39f4fd25a7342efb6ee5091b3c7aac6e0a67878fefef8119e21fbea63202e8"
+   "sha256": "5bb343ac4f20b005edd95f71c05f72a4f6a4f035666ec17c48def2b3bfbcffbd"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/H/geometry.stl?v=4836687efff9",
@@ -1438,11 +1440,11 @@
    "sha256": "4836687efff9d49c4c80e540dcec255ba78e3aef7a90679bee6a9945b0eea9e7"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=ea566b0ea400",
+   "url": "https://aij.eddy3d.com/api/cases/H/inflow_openfoam.txt?v=ad3394da178e",
    "path": "cases/H/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 198296,
-   "sha256": "ea566b0ea4001e3b1382eb3c5e40079fef989903a19b775c56ad95a2d69011d3"
+   "sha256": "ad3394da178e2a71efed9976741a81d96b550d7147eaf2a70d685606fd8d5c27"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/H/pairs/openfoam12-realizableKE.csv?v=915d369f503f",
@@ -1459,11 +1461,11 @@
    "sha256": "ef5fafc61b8ea8defdec24cf23252edd1d3acdbce1daeda2295da2a31d60f06a"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/H/points.json?v=b16d31c26eb0",
+   "url": "https://aij.eddy3d.com/api/cases/H/points.json?v=46791103f96e",
    "path": "cases/H/points.json",
    "media_type": "application/json",
    "bytes": 646283,
-   "sha256": "b16d31c26eb04043b5b092222aed116b128f8f63a9412056f56f550d1de660fc"
+   "sha256": "46791103f96ed35491e85854bfc7978ec5e729fd38ab649c989a7787a285ec25"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/H/probes.csv?v=450e304dc11d",
@@ -1494,18 +1496,18 @@
    "sha256": "9b8249ebd40392f2c94ff0346e375eba485d754f2bcfbc825bb5fe88047cafcc"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/H/validation.json?v=e396d6023708",
+   "url": "https://aij.eddy3d.com/api/cases/H/validation.json?v=242ce41c9721",
    "path": "cases/H/validation.json",
    "media_type": "application/json",
    "bytes": 13511,
-   "sha256": "e396d6023708e1416085181a6a43c3038ed2574bb44aaf06bfac64aa4acda9d4"
+   "sha256": "242ce41c97219f56ee46ae44353d3ff01f37a1878ce610dc55df3d5206f0ffb8"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/I.json?v=e5318f76e9a7",
+   "url": "https://aij.eddy3d.com/api/cases/I.json?v=1d9b071513ff",
    "path": "cases/I.json",
    "media_type": "application/json",
    "bytes": 17566,
-   "sha256": "e5318f76e9a74114bdcf9bfd974d06800c0df0fd7783a539ea053cc4943ef976"
+   "sha256": "1d9b071513ff79861feb7d0b612cb90d968615eb89459a07e36a7fb5e54e1d60"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/I/approach_flow.csv?v=8c9a2fa1669a",
@@ -1515,11 +1517,11 @@
    "sha256": "8c9a2fa1669ad55cfb86b2b158a9fd8556e6edcc0184c8baf85ccaba94defa43"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/I/geometry.json?v=b54a6cd9648c",
+   "url": "https://aij.eddy3d.com/api/cases/I/geometry.json?v=ef7e7a8ac30a",
    "path": "cases/I/geometry.json",
    "media_type": "application/json",
    "bytes": 2348,
-   "sha256": "b54a6cd9648c52744a2fed17fcbc28cd7b08e5aac2f64f38fa7be09976673fb5"
+   "sha256": "ef7e7a8ac30ac2a10e2ceaf9936343fcbb1fcf4b9006da5ab7a7cab35d5c0d9f"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/I/geometry.stl?v=ff61cbb22798",
@@ -1529,11 +1531,11 @@
    "sha256": "ff61cbb22798b0a8e10ed47f20da3cb2c7fa489e4483414cf9789364c47b659c"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=1183c5f5e90d",
+   "url": "https://aij.eddy3d.com/api/cases/I/inflow_openfoam.txt?v=7414567c1c56",
    "path": "cases/I/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 78968,
-   "sha256": "1183c5f5e90dd7ec48f32bc0dd93698a3c60949d721c2a511ce392779ba12ab6"
+   "sha256": "7414567c1c5685d7cfd403032c45b6443fd3572cead624259e1ed5b83e0d70d1"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/I/pairs/openfoam12-kEpsilon.csv?v=6e6ba0f446e8",
@@ -1564,11 +1566,11 @@
    "sha256": "2864fee9eb1972e691babaf0f7a9cc61019cfbb9697c5b11ab7e1cae789751a1"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/I/points.json?v=40063446a095",
+   "url": "https://aij.eddy3d.com/api/cases/I/points.json?v=124816e0247d",
    "path": "cases/I/points.json",
    "media_type": "application/json",
    "bytes": 193858,
-   "sha256": "40063446a0953788e9ef3d76a156d9d1efcf67e4771ce689d411391f9354360e"
+   "sha256": "124816e0247d31ab31acd2720dec08f1c14b665a0161b520815d50d498dbe235"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/I/probes.csv?v=67f76ec18f93",
@@ -1606,18 +1608,18 @@
    "sha256": "340002cd719f4d5bf1905b3b71d934d96409989fdc02013a55ae626476edc289"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/I/validation.json?v=eb459c5be2db",
+   "url": "https://aij.eddy3d.com/api/cases/I/validation.json?v=bc4bde0cc9a3",
    "path": "cases/I/validation.json",
    "media_type": "application/json",
    "bytes": 22985,
-   "sha256": "eb459c5be2db9664a9bb655eab974d198c9fb5f70462816f4b7e03337edb044a"
+   "sha256": "bc4bde0cc9a3eb1600b2758d0a4a70b5a0c0016c80ca6b8a4b70a183b6f8b7f8"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/J.json?v=8125f1a63ce4",
+   "url": "https://aij.eddy3d.com/api/cases/J.json?v=01428db69e78",
    "path": "cases/J.json",
    "media_type": "application/json",
    "bytes": 18784,
-   "sha256": "8125f1a63ce40d713b7077be31a54b29064b665c9f9d4bdef6663c1c4422fe22"
+   "sha256": "01428db69e7894db506488d0ddd32115e31fee603ac7f6762b7134ca9b97c4b8"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/J/approach_flow.csv?v=076668c06f1c",
@@ -1627,11 +1629,11 @@
    "sha256": "076668c06f1c98252006e9d9aaa100ca106ab3a4766565012e12ee4948dd5198"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/J/geometry.json?v=afacbd978580",
+   "url": "https://aij.eddy3d.com/api/cases/J/geometry.json?v=81b2ff2e9dc2",
    "path": "cases/J/geometry.json",
    "media_type": "application/json",
    "bytes": 2430,
-   "sha256": "afacbd97858076a2bf639fb044fc6b648d2042b58f0c7612484bee3e2c98cdf9"
+   "sha256": "81b2ff2e9dc269a20d2e295654a09a9b7dd0d33bc654271aa4d5235796ce3d3a"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/J/geometry.stl?v=1bd33d8d3531",
@@ -1641,11 +1643,11 @@
    "sha256": "1bd33d8d3531e7c9637e1b0bffa697a9193b502ec30333a59229afb75b09d5ef"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=b1af919614de",
+   "url": "https://aij.eddy3d.com/api/cases/J/inflow_openfoam.txt?v=2614043bd4e8",
    "path": "cases/J/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 56163,
-   "sha256": "b1af919614deb615f5e3cfaa9e17914b444e2bf759ab331295a42507c4fe7f4a"
+   "sha256": "2614043bd4e8d4b0f2f4b398e6e752e418e4169a6a71d5e3890b8d3f3ec3fbba"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/J/pairs/umf-buoyantKEpsilon.csv?v=87ba413bfa96",
@@ -1669,11 +1671,11 @@
    "sha256": "444b7aaa179115570e89110e2da80564c0469437de7be787adee53c3047aef6c"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/J/points.json?v=5844fd1d7408",
+   "url": "https://aij.eddy3d.com/api/cases/J/points.json?v=c5ff65dcf3e5",
    "path": "cases/J/points.json",
    "media_type": "application/json",
    "bytes": 234277,
-   "sha256": "5844fd1d74087714b70ecda16801fa259fffbc0a588ffdba3a827af9a5528637"
+   "sha256": "c5ff65dcf3e58a35f84f8c786c633a0e496f2f3699eb9c7dd3a3a72326016813"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/J/probes.csv?v=da4854c6791c",
@@ -1711,18 +1713,18 @@
    "sha256": "1f08bf8cf0018c27935afaf67a5e5aa5af30227a83a6654b8cc7b3cda6341a72"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/J/validation.json?v=a19480bde116",
+   "url": "https://aij.eddy3d.com/api/cases/J/validation.json?v=493511ba7cda",
    "path": "cases/J/validation.json",
    "media_type": "application/json",
    "bytes": 87331,
-   "sha256": "a19480bde11655442456d4eb66c57bd92ba8c1bcf2fbe687268243c3f64be23a"
+   "sha256": "493511ba7cda9c73d6e19dac7d7330f0c04c12349e826cc0adfe0826faa9f5c8"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/K.json?v=c4168beebbf5",
+   "url": "https://aij.eddy3d.com/api/cases/K.json?v=a5f8a6b5a7eb",
    "path": "cases/K.json",
    "media_type": "application/json",
    "bytes": 17445,
-   "sha256": "c4168beebbf5a98b67e84ebcfd55714e7bd099e236b6ff58071e4c98e24f14db"
+   "sha256": "a5f8a6b5a7ebef830b2b004ee1af2f0aae9e99ca110b3fb3d700d4b0fa7ffa84"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/K/approach_flow.csv?v=5d197b5001ba",
@@ -1732,11 +1734,11 @@
    "sha256": "5d197b5001ba9c13e463c3dbf809945b1f8194eab418d9307cf73f1f2d33ad88"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/K/geometry.json?v=99c415c23b2f",
+   "url": "https://aij.eddy3d.com/api/cases/K/geometry.json?v=8e8138cbf055",
    "path": "cases/K/geometry.json",
    "media_type": "application/json",
    "bytes": 12617,
-   "sha256": "99c415c23b2fa56bd6cb85e5ac05a8318c83b661dbeb2f5d3a83b8759273f468"
+   "sha256": "8e8138cbf055d6c5f1c3631bf0ddcb270410b67a97425641f2f9d386e36e365a"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/K/geometry.stl?v=f0f8a3adfa29",
@@ -1746,11 +1748,11 @@
    "sha256": "f0f8a3adfa290e86df4bf4f8efb5466cb1d8d3fd7424a24be80f39fd3370ce41"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=605be23299f2",
+   "url": "https://aij.eddy3d.com/api/cases/K/inflow_openfoam.txt?v=baf754a17678",
    "path": "cases/K/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 29827,
-   "sha256": "605be23299f2051a504801550efbc25382cbea5dfb15d94096592d2ef4c85805"
+   "sha256": "baf754a1767873250ed714b1ad1e917bb7ab22f726b4c8fa71f7d74f639559cd"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/K/pairs/openfoam12-realizableKE.csv?v=746a236c4635",
@@ -1767,11 +1769,11 @@
    "sha256": "8708f3251861d675fcfe23d03d238885bae813003f65372430b5ee0cfd60f3d6"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/K/points.json?v=c9d32f140fb7",
+   "url": "https://aij.eddy3d.com/api/cases/K/points.json?v=859018f2b534",
    "path": "cases/K/points.json",
    "media_type": "application/json",
    "bytes": 85510,
-   "sha256": "c9d32f140fb7213a5182b2f6fcef39cbc1bdfd612880f6ce7949d5bdbf416879"
+   "sha256": "859018f2b534a33935df020d352954f18cc42c57df2cf3b47f985509717d93fa"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/K/probes.csv?v=16f8836953ce",
@@ -1802,18 +1804,18 @@
    "sha256": "b2d154aedb54993b806eaffd4f73361250cc1a5d9da68a8623bb7632a933d55c"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/K/validation.json?v=91c93df9a939",
+   "url": "https://aij.eddy3d.com/api/cases/K/validation.json?v=c5db8d3f02c0",
    "path": "cases/K/validation.json",
    "media_type": "application/json",
    "bytes": 22759,
-   "sha256": "91c93df9a9399752aa89aa798106d75e96dcc2183c871174d99f44db825c2447"
+   "sha256": "c5db8d3f02c0412bbc178c05e8961395cca94aa18cd04905fcbec728457ea744"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/L.json?v=101633b89c3a",
+   "url": "https://aij.eddy3d.com/api/cases/L.json?v=01c202398f68",
    "path": "cases/L.json",
    "media_type": "application/json",
    "bytes": 19171,
-   "sha256": "101633b89c3ae0dd8d71c26efb3fb6653627a7ee5d330193a1cd29eb6aac9676"
+   "sha256": "01c202398f68caa33defbd31a0fdea611e41a98f292b036c89ce9673b85a40e6"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/L/approach_flow.csv?v=c428993827d4",
@@ -1823,11 +1825,11 @@
    "sha256": "c428993827d4593111756048f761c0d8c1308bc5d35f33130a8676c34a80b077"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/L/geometry.json?v=141ddcf87882",
+   "url": "https://aij.eddy3d.com/api/cases/L/geometry.json?v=4c33e6aa1d3a",
    "path": "cases/L/geometry.json",
    "media_type": "application/json",
    "bytes": 18497,
-   "sha256": "141ddcf8788270634c249f24c37dbce303f79f2bfac8255ec07d5374774ab4d8"
+   "sha256": "4c33e6aa1d3afc408cab0b4bbc5cec0953ccbb8e089b459e80f09a583ab88eb7"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/L/geometry.stl?v=20864bc75187",
@@ -1837,11 +1839,11 @@
    "sha256": "20864bc7518792c737eb094c784508f259788d5835badf908edd2fe6ad044a3f"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=b471653c5b01",
+   "url": "https://aij.eddy3d.com/api/cases/L/inflow_openfoam.txt?v=5a2cd807c794",
    "path": "cases/L/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 45485,
-   "sha256": "b471653c5b010d18accc8dde37fe4446a0b0c46f757091533e98c89b4e831df4"
+   "sha256": "5a2cd807c79499903947012a54ac18c462fbb264f39ddf71108ff97560f94b00"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/L/pairs/umf-realizableKE.csv?v=a0aedc557c46",
@@ -1858,11 +1860,11 @@
    "sha256": "b575fe11d107f31aacb2052bb31783d90964d5f90068fc5d8a8566f1004ef1f7"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/L/points.json?v=68ff4f0b1f7d",
+   "url": "https://aij.eddy3d.com/api/cases/L/points.json?v=338897ec73e5",
    "path": "cases/L/points.json",
    "media_type": "application/json",
    "bytes": 217229,
-   "sha256": "68ff4f0b1f7d24d5f720eb540a352474eeac769b1d245015bdd357160c5ef06d"
+   "sha256": "338897ec73e516e20b1a5b5a3026e363fb7881d51d05362e62b21f6396830c05"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/L/probes.csv?v=abee3cd8c088",
@@ -1900,18 +1902,18 @@
    "sha256": "ddde236d69feb894a83ee8d846098a31d4b2863829152d54e08a6fd4f891bf00"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/L/validation.json?v=f82e7ea00c01",
+   "url": "https://aij.eddy3d.com/api/cases/L/validation.json?v=53fec11aa2d1",
    "path": "cases/L/validation.json",
    "media_type": "application/json",
    "bytes": 31131,
-   "sha256": "f82e7ea00c01860ec410633785d5f48ff28740bc5ed5da053e39792c52a0e194"
+   "sha256": "53fec11aa2d156d044c833da9f9ab27d973b8602d3c915c159a8798b7e56f680"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/M.json?v=1be87c6005a3",
+   "url": "https://aij.eddy3d.com/api/cases/M.json?v=a09dbb0493c8",
    "path": "cases/M.json",
    "media_type": "application/json",
    "bytes": 25067,
-   "sha256": "1be87c6005a3713ea837e7b13d122713192a2b779255851ba5a5469fd075a697"
+   "sha256": "a09dbb0493c8540fe0f0b4321acfc3527e9efa6b53b4859ee94a10c633e00f35"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/M/approach_flow.csv?v=0042caa39493",
@@ -1921,11 +1923,11 @@
    "sha256": "0042caa394930c19454a0b2667dbda1e2a762641d7d57f443329e1088eb376ee"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/M/geometry.json?v=7ed7c1149814",
+   "url": "https://aij.eddy3d.com/api/cases/M/geometry.json?v=6f5689a1d5bb",
    "path": "cases/M/geometry.json",
    "media_type": "application/json",
    "bytes": 2725,
-   "sha256": "7ed7c1149814feb8c95536861a2f5575aea6d8c745942534db703dedf464fd30"
+   "sha256": "6f5689a1d5bb8a1c4d4f9fdda893713df0d9dea3898e91ee30ec805810402fc7"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/M/geometry.stl?v=e4e0a2044536",
@@ -1935,11 +1937,11 @@
    "sha256": "e4e0a2044536248881898be3bf926b0c0da18b125b29403d2c260c95a5931525"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=bf0c94945eda",
+   "url": "https://aij.eddy3d.com/api/cases/M/inflow_openfoam.txt?v=5502de9b73fc",
    "path": "cases/M/inflow_openfoam.txt",
    "media_type": "text/plain",
    "bytes": 49658,
-   "sha256": "bf0c94945eda987da4532b585264654379e7d28732694317b70e78f095819a53"
+   "sha256": "5502de9b73fc2770cd6a3f5a041bf1f18fc33b62aaef0c1c8b66b5ff7a3b8365"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/M/pairs/openfoam12-realizableKE.csv?v=9ea7d94ddd27",
@@ -1956,11 +1958,11 @@
    "sha256": "8d32dc8f762bb8ae49e0b2252121df12bf2f94c98e724f252e887a368b18bb20"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/M/points.json?v=9122e32cfa42",
+   "url": "https://aij.eddy3d.com/api/cases/M/points.json?v=08bc4aee23dc",
    "path": "cases/M/points.json",
    "media_type": "application/json",
    "bytes": 133323,
-   "sha256": "9122e32cfa42ece0ae0d23e4935ee9f6b258fd923ca66ab4255ccb63130e3399"
+   "sha256": "08bc4aee23dc9f6a58c1338ede838a44be23bdd252135200e7e58b9ada27004e"
   },
   {
    "url": "https://aij.eddy3d.com/api/cases/M/probes.csv?v=877ae498c348",
@@ -2012,18 +2014,18 @@
    "sha256": "9f5aad42e1dd294c6eb32fb75951c9be9c3859dfdcbe35dffe9acd80d860841e"
   },
   {
-   "url": "https://aij.eddy3d.com/api/cases/M/validation.json?v=9a53728b3f9c",
+   "url": "https://aij.eddy3d.com/api/cases/M/validation.json?v=09bf2d964191",
    "path": "cases/M/validation.json",
    "media_type": "application/json",
    "bytes": 54828,
-   "sha256": "9a53728b3f9c241a04b683c1808a115ad69113537f63322e834f674776e987ea"
+   "sha256": "09bf2d9641919456355f9b5be029bc20e041bc6c410068f8d5d3990bfc210c3f"
   },
   {
-   "url": "https://aij.eddy3d.com/api/geometry.json?v=91f2aaacfaa7",
+   "url": "https://aij.eddy3d.com/api/geometry.json?v=7c1991095300",
    "path": "geometry.json",
    "media_type": "application/json",
    "bytes": 18312,
-   "sha256": "91f2aaacfaa7cec432de705e027541bf27ff6fab7f58ea24d49a0007b30574d7"
+   "sha256": "7c1991095300045cedcebf2b7da803fb7a7aced0e816a00f58142cb0b66c83f6"
   },
   {
    "url": "https://aij.eddy3d.com/api/geometry.zip?v=9ed663e1d97c",
@@ -2033,11 +2035,11 @@
    "sha256": "9ed663e1d97cd167b478dd1ec8cb96689362b39b4efecb95cdd00b9b3dbcae40"
   },
   {
-   "url": "https://aij.eddy3d.com/api/llms.txt?v=0d8440ff2a96",
+   "url": "https://aij.eddy3d.com/api/llms.txt?v=7f19750f32e2",
    "path": "llms.txt",
    "media_type": "text/plain",
-   "bytes": 52469,
-   "sha256": "0d8440ff2a9662fc101e2883d0c6b3e691bd876a6d617a17ebbc1cf3cc6683a2"
+   "bytes": 52605,
+   "sha256": "7f19750f32e253c47303f812eda32ccd551f96b49378d2356f370564b05d04c0"
   },
   {
    "url": "https://aij.eddy3d.com/api/openapi.json?v=5c25fe6a3d6e",
@@ -2124,18 +2126,18 @@
    "sha256": "0aae4d98bffe29d63346264a3d5b2fe1c5e899cadbeda303591f736b167cda82"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions.json?v=5a086b378ea3",
+   "url": "https://aij.eddy3d.com/api/submissions.json?v=5b36dd2bcd75",
    "path": "submissions.json",
    "media_type": "application/json",
-   "bytes": 50449,
-   "sha256": "5a086b378ea3ae35efdaa11d844b1b903f0b6e821296f1bd579d93ac499d1c3a"
+   "bytes": 54270,
+   "sha256": "5b36dd2bcd7519bb94838a1aa4501b74371fc30490f9a2476cfe24e3d35826c1"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casee-refined-mesh.json?v=7d930fd8f574",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casee-refined-mesh.json?v=6b1221fe59f7",
    "path": "submissions/eddy3d-of12-casee-refined-mesh.json",
    "media_type": "application/json",
    "bytes": 9373,
-   "sha256": "7d930fd8f5746df2482d9d7858cf95259298bbb2a37fc69c95faf18c79cc0bea"
+   "sha256": "6b1221fe59f78b56b2cf90a3e4a6cf0a05cbd9adb38e08acea3e6f27c1435109"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casee-refined-mesh/E.csv?v=c302ea867647",
@@ -2145,11 +2147,11 @@
    "sha256": "c302ea8676479022f91292db92cc90a2d0088c81d032576ee4494eb0752f4c55"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casek-workbook-inflow.json?v=4892348ac875",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casek-workbook-inflow.json?v=dad21c04d4f8",
    "path": "submissions/eddy3d-of12-casek-workbook-inflow.json",
    "media_type": "application/json",
    "bytes": 11679,
-   "sha256": "4892348ac8759b1032abd6b8de317929875043ef7498ff688e2e5e44b0dd2491"
+   "sha256": "dad21c04d4f8250335ef6f0de3a75f8e64e4c61b3a94143864391f9c74dfa1ab"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-casek-workbook-inflow/K.csv?v=fd83799198fb",
@@ -2159,11 +2161,11 @@
    "sha256": "fd83799198fbb8dbb6701b53cad31e6e70f615876748a4b9fb12fd2e7122fed4"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-measured-inlet.json?v=3caffd716586",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-measured-inlet.json?v=0191ff798470",
    "path": "submissions/eddy3d-of12-measured-inlet.json",
    "media_type": "application/json",
    "bytes": 25388,
-   "sha256": "3caffd7165861c4257946ee2f4f469311d20e0ba49afd039a1bc41a87fdccfcb"
+   "sha256": "0191ff798470fd029668fc84c1970216b33c80ea983b4ccfd63480563452a3ab"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-measured-inlet/A.csv?v=cdc0dad39c20",
@@ -2187,11 +2189,11 @@
    "sha256": "222411bc15a19741ed7ee1fe16eef27bd0f1564f4a6933105c6a44d64936a2d0"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-mesh2x-measured-inlet.json?v=89bd2f3cb7f7",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-mesh2x-measured-inlet.json?v=6e1d0907a489",
    "path": "submissions/eddy3d-of12-mesh2x-measured-inlet.json",
    "media_type": "application/json",
    "bytes": 10424,
-   "sha256": "89bd2f3cb7f7c6f28d09840688c525e4ad0a56899578dfbffb807ef9cc3ee425"
+   "sha256": "6e1d0907a489938d3ee2d64bc6450a468decf0adeb885a84269fba76d8fdb655"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-mesh2x-measured-inlet/A.csv?v=d21d791d27b1",
@@ -2201,11 +2203,11 @@
    "sha256": "d21d791d27b10777d5eca6cbaa4137e956292f2306673859b5ce277900e4b96b"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted.json?v=5d85675aaa13",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted.json?v=a80d9fe534b7",
    "path": "submissions/eddy3d-of12-nutcap-lifted.json",
    "media_type": "application/json",
    "bytes": 111212,
-   "sha256": "5d85675aaa13c6516c3788573b5fba0a1145e11e705384b8adc194ce41c382f3"
+   "sha256": "a80d9fe534b7b62b05429d201650d1425f79f01cff0205664b799d91f356c72a"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-nutcap-lifted/A.csv?v=d55ee1f8ca3c",
@@ -2285,11 +2287,11 @@
    "sha256": "6fd56831269cb64f37b6bd4a186ea7c4eb206a2d7e1fe96d5b1bd30c90e7e604"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans.json?v=4b3ebd83a96e",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans.json?v=a3bdee00b6ec",
    "path": "submissions/eddy3d-of12-sst-urans.json",
    "media_type": "application/json",
    "bytes": 10459,
-   "sha256": "4b3ebd83a96e9e9a34ba60ea7204252ef13fde36958c37ae2b06c9877ba54859"
+   "sha256": "a3bdee00b6ecf978cd6f6d267203d6d8b6e3cb044af604f9c92e2a65396e060c"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of12-sst-urans/A.csv?v=98a4d275b3f2",
@@ -2299,11 +2301,25 @@
    "sha256": "98a4d275b3f24a3c3579b18f2dfff08685c77f558987b79768a1fae48728787d"
   },
   {
-   "url": "https://aij.eddy3d.com/api/submissions/example-openfoam12.json?v=0d82f3bd52c8",
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of14.json?v=19293205a0c5",
+   "path": "submissions/eddy3d-of14.json",
+   "media_type": "application/json",
+   "bytes": 16005,
+   "sha256": "19293205a0c56d8c14635d2d076d4ada1b4f79e191dd3db367334b6161e22148"
+  },
+  {
+   "url": "https://aij.eddy3d.com/api/submissions/eddy3d-of14/F.csv?v=b192ac81be50",
+   "path": "submissions/eddy3d-of14/F.csv",
+   "media_type": "text/csv",
+   "bytes": 3879,
+   "sha256": "b192ac81be5002640e504874d3497e69d0d3a493238095ca05f0d61dabf018fe"
+  },
+  {
+   "url": "https://aij.eddy3d.com/api/submissions/example-openfoam12.json?v=9c47faacaae2",
    "path": "submissions/example-openfoam12.json",
    "media_type": "application/json",
    "bytes": 8872,
-   "sha256": "0d82f3bd52c8c457bf56e064785f15d57e522c22051ce336a81acbea5dfb81b2"
+   "sha256": "9c47faacaae22f5af8dd52c63a9b7d130331366bf4ea14cb30a7bc6486ebe2c3"
   },
   {
    "url": "https://aij.eddy3d.com/api/submissions/example-openfoam12/A.csv?v=4eec5b1fe73a",
@@ -2313,11 +2329,11 @@
    "sha256": "4eec5b1fe73a82f78f5312644aa06f5af0e41f958ebe23c07839d0d67299dd76"
   },
   {
-   "url": "https://aij.eddy3d.com/api/validation.json?v=a0dc6d032ea4",
+   "url": "https://aij.eddy3d.com/api/validation.json?v=fdeccf8f7398",
    "path": "validation.json",
    "media_type": "application/json",
    "bytes": 83518,
-   "sha256": "a0dc6d032ea4a4076768c63ad280787ee1ca43e8577ab49f4debbab136ce4814"
+   "sha256": "fdeccf8f7398fe878b2b9856a035b4f31dfc321a3773b19c0903204e5f380c0c"
   }
  ],
  "license_detail": {
@@ -2329,14 +2345,14 @@
  "cite": {
   "api": {
    "title": "AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API",
-   "version": "3.12.0",
-   "url": "https://aij.eddy3d.com/api/3.12.0/index.json",
-   "release_url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/releases/tag/v3.12.0",
+   "version": "3.13.0",
+   "url": "https://aij.eddy3d.com/api/3.13.0/index.json",
+   "release_url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/releases/tag/v3.13.0",
    "doi": null,
-   "apa": "Karadag, I., & Kastner, P. (2026). AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API (Version 3.12.0) [Data set]. Sustainable Urban Systems Lab. https://aij.eddy3d.com/api/3.12.0/index.json",
-   "bibtex": "@misc{aijuwe_api_3_12_0,\n  author    = \"Karadag, Ilker and Kastner, Patrick\",\n  title     = \"{AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API}\",\n  year      = \"2026\",\n  version   = \"3.12.0\",\n  publisher = \"Sustainable Urban Systems Lab\",\n  url       = \"https://aij.eddy3d.com/api/3.12.0/index.json\",\n  note      = \"Data set; data version fab9d01d5f64\"\n}",
+   "apa": "Karadag, I., & Kastner, P. (2026). AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API (Version 3.13.0) [Data set]. Sustainable Urban Systems Lab. https://aij.eddy3d.com/api/3.13.0/index.json",
+   "bibtex": "@misc{aijuwe_api_3_13_0,\n  author    = \"Karadag, Ilker and Kastner, Patrick\",\n  title     = \"{AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API}\",\n  year      = \"2026\",\n  version   = \"3.13.0\",\n  publisher = \"Sustainable Urban Systems Lab\",\n  url       = \"https://aij.eddy3d.com/api/3.13.0/index.json\",\n  note      = \"Data set; data version 822ad26b5065\"\n}",
    "csl_json": {
-    "id": "aijuwe-api-3.12.0",
+    "id": "aijuwe-api-3.13.0",
     "type": "dataset",
     "title": "AIJ Urban Wind Environment benchmark, Cases A-M: cleaned wind-tunnel and field data, geometry and validation API",
     "author": [
@@ -2353,15 +2369,15 @@
      "date-parts": [
       [
        2026,
-       11,
-       29
+       12,
+       25
       ]
      ]
     },
-    "version": "3.12.0",
+    "version": "3.13.0",
     "publisher": "Sustainable Urban Systems Lab",
-    "URL": "https://aij.eddy3d.com/api/3.12.0/index.json",
-    "note": "Data version fab9d01d5f64"
+    "URL": "https://aij.eddy3d.com/api/3.13.0/index.json",
+    "note": "Data version 822ad26b5065"
    }
   },
   "benchmark": "Kikumoto, H., Okaze, T., Yoshie, R., Tachibana, T., Ishihara, T., Nonomura, Y., Kiyota, N., Kondo, H., Mochida, A., Tominaga, Y. (2026). Comprehensive Experimental Database for Validating CFD Simulations in Urban Wind Environment: Benchmark Cases Curated by the Architectural Institute of Japan. Japan Architectural Review 9(1), e70083. https://doi.org/10.1002/2475-8876.70083",

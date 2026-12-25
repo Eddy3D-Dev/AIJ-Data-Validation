@@ -1,16 +1,30 @@
 {
  "$schema": "https://aij.eddy3d.com/api/schemas/versions.schema.json",
  "schema_version": "2.7.0",
- "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
+ "data_version": "822ad26b5065b5275a8ca1c13ea7e22a72e6932065372df6b6c5fd774d139d00",
  "license": "CC-BY-4.0",
  "description": "Every release of the data and API, newest first. The unversioned /api/ paths serve `latest`. To pin an analysis to a release, fetch its files from its `base_url` instead (the paths are those of its index.json): a release's files never change. `data_version` is the latest release's.",
- "latest": "3.12.0",
+ "latest": "3.13.0",
  "latest_base_url": "https://aij.eddy3d.com/api",
  "versions": [
   {
+   "version": "3.13.0",
+   "date": "2026-12-25",
+   "status": "latest",
+   "schema_version": "2.7.0",
+   "data_version": "822ad26b5065b5275a8ca1c13ea7e22a72e6932065372df6b6c5fd774d139d00",
+   "base_url": "https://aij.eddy3d.com/api/3.13.0",
+   "index_url": "https://aij.eddy3d.com/api/3.13.0/index.json",
+   "fallback_base_url": "https://raw.githubusercontent.com/Eddy3D-Dev/AIJ-Data-Validation/v3.13.0/docs/api/3.13.0",
+   "self_contained": true,
+   "tag": "v3.13.0",
+   "tag_url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/releases/tag/v3.13.0",
+   "changelog_url": "https://github.com/Eddy3D-Dev/AIJ-Data-Validation/blob/v3.13.0/CHANGELOG.md"
+  },
+  {
    "version": "3.12.0",
    "date": "2026-11-29",
-   "status": "latest",
+   "status": "superseded",
    "schema_version": "2.7.0",
    "data_version": "fab9d01d5f64d57c19e4177a4da0d32e9c7ada8e890b0ea81216a5e79037c021",
    "base_url": "https://aij.eddy3d.com/api/3.12.0",

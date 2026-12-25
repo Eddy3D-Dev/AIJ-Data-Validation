@@ -1,0 +1,14 @@
+# Eddy3D's Case F fixture on OpenFOAM 14, 2026-12-24 (Eddy3D docs/VALIDATION.md, row 12). The served OpenFOAM 12 run is of 2026-10-18,
+# before Eddy3D lifted OpenFOAM's eddy-viscosity cap (Eddy3D#1064), so the run to compare with is eddy3d-of12-nutcap-lifted.
+solver: OpenFOAM foamRun, incompressibleFluid (Eddy3D Outdoor case writer)
+version: "14"
+url: https://openfoam.org
+author: Sustainable Urban Systems Lab
+licence: CC-BY-4.0
+contact: https://github.com/Eddy3D-Dev/AIJ-Data-Validation/discussions
+inlet: the tunnel's own tabulated inflow (the workbook's Inflow sheet), 10 m/s at 500 m
+mesh: snappyHexMesh, full scale, 4 m building cells and 2 m on the edges, 2,194,065 cells; the cells sealed off between buildings are removed before the snap
+turbulence_model: realizable k-epsilon, nutMaxCoeff 1.5e8
+compute: 2000 iterations, steady, 32 ranks, 32 min
+units: normalised
+notes: Case F, wind from NNW only. Probed at the STL's own ground plus the instrument height (the served run's agl frame), over the model's own approach speed at 500 m, 9.849 m/s. checkMesh fails one check (41 highly skew faces, maximum skewness 14.8), so the solve ran on Eddy3D's hardened numerics, and it ended at the iteration limit. At this cell size the gaps between buildings under about 4 m hold little or no mesh; a 6.8 M cell mesh that fills them moves the speed at a tunnel point by 0.018 of U(500 m) on average, and no tunnel point stands in one.

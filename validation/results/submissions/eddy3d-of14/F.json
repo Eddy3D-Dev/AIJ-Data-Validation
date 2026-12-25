@@ -1,0 +1,377 @@
+{
+ "case": "F",
+ "engine": "eddy3d-of14",
+ "units_given": "normalised",
+ "U_ref_m_s": null,
+ "U_ref_meaning": "the table holds the mean speed over U(500 m); give ratios over your own U(500 m) of the approach flow",
+ "conventions": "velocities and the speed over U_ref, k over U_ref^2 (Cases E, F and G publish ratios already); U, V, W, |U| and the thermistor bracket scored as signed velocities (FAC2's ratio keeps the sign; hit rate D = 0.25, W = 0.05); k by the plain definitions (D = 0.25 only); a thermistor, cup or sonic reading (a mean scalar speed) scored against |U| (vs.vector) and sqrt(|U|^2 + 2k) (vs.scalar), the two ends of its bracket; c* = C/c0 with one detection limit per case, 1e-3 of the largest measured value; theta = (T_floor - T)/(T_floor - T_H) scored like a positive velocity. The same conventions score the served Eddy3D results (docs/validation/method.md).",
+ "value_columns_given": [
+  "speed",
+  "k"
+ ],
+ "key_columns_given": [
+  "config",
+  "campaign",
+  "run",
+  "wind_direction_deg",
+  "point_id"
+ ],
+ "model_rows": 46,
+ "model_rows_unmatched": 0,
+ "groups": [
+  {
+   "key": "default.field.wd337.5",
+   "group": {
+    "config": "default",
+    "campaign": "field",
+    "wind_direction_deg": 337.5
+   },
+   "points_measured": 13,
+   "scores": {
+    "vs.scalar": {
+     "Count": 13,
+     "MeanObserved": 0.2569230769230769,
+     "MeanPredicted": 0.254554534944893,
+     "Fb": 0.009261566579752184,
+     "Nmse": 0.0903851176927144,
+     "Nad": 0.1199256222535133,
+     "Fac2": 1.0,
+     "HitRate": 0.5384615384615384,
+     "Mg": 0.9936567036083415,
+     "Vg": 1.0950165385984694,
+     "GeometricPairs": 13,
+     "R": 0.8509677653009653
+    },
+    "vs.vector": {
+     "Count": 13,
+     "MeanObserved": 0.2569230769230769,
+     "MeanPredicted": 0.2166717407714422,
+     "Fb": 0.16998216470180164,
+     "Nmse": 0.1525708894713298,
+     "Nad": 0.17737875729049046,
+     "Fac2": 0.9230769230769231,
+     "HitRate": 0.38461538461538464,
+     "Mg": 1.2709475017812084,
+     "Vg": 1.270783997451591,
+     "GeometricPairs": 13,
+     "R": 0.8282423896602991
+    }
+   },
+   "coverage": {
+    "vs.scalar": {
+     "scored": 13,
+     "measured": 13
+    },
+    "vs.vector": {
+     "scored": 13,
+     "measured": 13
+    }
+   }
+  },
+  {
+   "key": "default.wind_tunnel.wd337.5",
+   "group": {
+    "config": "default",
+    "campaign": "wind_tunnel",
+    "wind_direction_deg": 337.5
+   },
+   "points_measured": 13,
+   "scores": {
+    "vs.scalar": {
+     "Count": 13,
+     "MeanObserved": 0.26069230769230767,
+     "MeanPredicted": 0.26390313830399337,
+     "Fb": -0.01224116845157798,
+     "Nmse": 0.04285409726496389,
+     "Nad": 0.08440802062179197,
+     "Fac2": 1.0,
+     "HitRate": 0.6153846153846154,
+     "Mg": 0.9767174422879494,
+     "Vg": 1.0661831963487334,
+     "GeometricPairs": 13,
+     "R": 0.927403184139469
+    },
+    "vs.vector": {
+     "Count": 13,
+     "MeanObserved": 0.26069230769230767,
+     "MeanPredicted": 0.2250133768835471,
+     "Fb": 0.14691584612569392,
+     "Nmse": 0.081826897199,
+     "Nad": 0.12336994117311423,
+     "Fac2": 0.9230769230769231,
+     "HitRate": 0.46153846153846156,
+     "Mg": 1.2557520174126404,
+     "Vg": 1.1915030959648862,
+     "GeometricPairs": 13,
+     "R": 0.9186443665367663
+    }
+   },
+   "coverage": {
+    "vs.scalar": {
+     "scored": 13,
+     "measured": 13
+    },
+    "vs.vector": {
+     "scored": 13,
+     "measured": 13
+    }
+   }
+  },
+  {
+   "key": "h20.wind_tunnel.wd337.5",
+   "group": {
+    "config": "h20",
+    "campaign": "wind_tunnel",
+    "wind_direction_deg": 337.5
+   },
+   "points_measured": 13,
+   "scores": {
+    "vs.scalar": {
+     "Count": 13,
+     "MeanObserved": 0.3545384615384615,
+     "MeanPredicted": 0.3540332508386177,
+     "Fb": 0.001425997371949759,
+     "Nmse": 0.06195993895011773,
+     "Nad": 0.10096611025212288,
+     "Fac2": 0.9230769230769231,
+     "HitRate": 0.7692307692307693,
+     "Mg": 0.9999821486420202,
+     "Vg": 1.1003012701534274,
+     "GeometricPairs": 13,
+     "R": 0.754476788924529
+    },
+    "vs.vector": {
+     "Count": 13,
+     "MeanObserved": 0.3545384615384615,
+     "MeanPredicted": 0.3217140434497861,
+     "Fb": 0.09707740184783749,
+     "Nmse": 0.08381237965746188,
+     "Nad": 0.12116818614426572,
+     "Fac2": 0.9230769230769231,
+     "HitRate": 0.6153846153846154,
+     "Mg": 1.1316340713483724,
+     "Vg": 1.1481200824038318,
+     "GeometricPairs": 13,
+     "R": 0.7512739586827386
+    }
+   },
+   "coverage": {
+    "vs.scalar": {
+     "scored": 13,
+     "measured": 13
+    },
+    "vs.vector": {
+     "scored": 13,
+     "measured": 13
+    }
+   }
+  },
+  {
+   "key": "h5.wind_tunnel.wd337.5",
+   "group": {
+    "config": "h5",
+    "campaign": "wind_tunnel",
+    "wind_direction_deg": 337.5
+   },
+   "points_measured": 7,
+   "scores": {
+    "vs.scalar": {
+     "Count": 7,
+     "MeanObserved": 0.21757142857142858,
+     "MeanPredicted": 0.21459253437568643,
+     "Fb": 0.013785944461577835,
+     "Nmse": 0.041928280770202817,
+     "Nad": 0.0758790674676687,
+     "Fac2": 1.0,
+     "HitRate": 0.7142857142857143,
+     "Mg": 0.9742425234491742,
+     "Vg": 1.0481333383266282,
+     "GeometricPairs": 7,
+     "R": 0.9538933133337408
+    },
+    "vs.vector": {
+     "Count": 7,
+     "MeanObserved": 0.21757142857142858,
+     "MeanPredicted": 0.1792795858889594,
+     "Fb": 0.1929784291192297,
+     "Nmse": 0.10239315466330065,
+     "Nad": 0.12357597575978892,
+     "Fac2": 0.8571428571428571,
+     "HitRate": 0.7142857142857143,
+     "Mg": 1.3172637818028714,
+     "Vg": 1.27727292389654,
+     "GeometricPairs": 7,
+     "R": 0.9356813790303156
+    }
+   },
+   "coverage": {
+    "vs.scalar": {
+     "scored": 7,
+     "measured": 7
+    },
+    "vs.vector": {
+     "scored": 7,
+     "measured": 7
+    }
+   }
+  }
+ ],
+ "headline": {
+  "default.field.wd337.5: √(|U|²+2k)": "default.field.wd337.5/vs.scalar",
+  "default.field.wd337.5: |U|": "default.field.wd337.5/vs.vector",
+  "default.wind_tunnel.wd337.5: √(|U|²+2k)": "default.wind_tunnel.wd337.5/vs.scalar",
+  "default.wind_tunnel.wd337.5: |U|": "default.wind_tunnel.wd337.5/vs.vector",
+  "h20.wind_tunnel.wd337.5: √(|U|²+2k)": "h20.wind_tunnel.wd337.5/vs.scalar",
+  "h20.wind_tunnel.wd337.5: |U|": "h20.wind_tunnel.wd337.5/vs.vector",
+  "h5.wind_tunnel.wd337.5: √(|U|²+2k)": "h5.wind_tunnel.wd337.5/vs.scalar",
+  "h5.wind_tunnel.wd337.5: |U|": "h5.wind_tunnel.wd337.5/vs.vector"
+ },
+ "scores": {
+  "default.field.wd337.5/vs.scalar": {
+   "Count": 13,
+   "MeanObserved": 0.2569230769230769,
+   "MeanPredicted": 0.254554534944893,
+   "Fb": 0.009261566579752184,
+   "Nmse": 0.0903851176927144,
+   "Nad": 0.1199256222535133,
+   "Fac2": 1.0,
+   "HitRate": 0.5384615384615384,
+   "Mg": 0.9936567036083415,
+   "Vg": 1.0950165385984694,
+   "GeometricPairs": 13,
+   "R": 0.8509677653009653
+  },
+  "default.field.wd337.5/vs.vector": {
+   "Count": 13,
+   "MeanObserved": 0.2569230769230769,
+   "MeanPredicted": 0.2166717407714422,
+   "Fb": 0.16998216470180164,
+   "Nmse": 0.1525708894713298,
+   "Nad": 0.17737875729049046,
+   "Fac2": 0.9230769230769231,
+   "HitRate": 0.38461538461538464,
+   "Mg": 1.2709475017812084,
+   "Vg": 1.270783997451591,
+   "GeometricPairs": 13,
+   "R": 0.8282423896602991
+  },
+  "default.wind_tunnel.wd337.5/vs.scalar": {
+   "Count": 13,
+   "MeanObserved": 0.26069230769230767,
+   "MeanPredicted": 0.26390313830399337,
+   "Fb": -0.01224116845157798,
+   "Nmse": 0.04285409726496389,
+   "Nad": 0.08440802062179197,
+   "Fac2": 1.0,
+   "HitRate": 0.6153846153846154,
+   "Mg": 0.9767174422879494,
+   "Vg": 1.0661831963487334,
+   "GeometricPairs": 13,
+   "R": 0.927403184139469
+  },
+  "default.wind_tunnel.wd337.5/vs.vector": {
+   "Count": 13,
+   "MeanObserved": 0.26069230769230767,
+   "MeanPredicted": 0.2250133768835471,
+   "Fb": 0.14691584612569392,
+   "Nmse": 0.081826897199,
+   "Nad": 0.12336994117311423,
+   "Fac2": 0.9230769230769231,
+   "HitRate": 0.46153846153846156,
+   "Mg": 1.2557520174126404,
+   "Vg": 1.1915030959648862,
+   "GeometricPairs": 13,
+   "R": 0.9186443665367663
+  },
+  "h20.wind_tunnel.wd337.5/vs.scalar": {
+   "Count": 13,
+   "MeanObserved": 0.3545384615384615,
+   "MeanPredicted": 0.3540332508386177,
+   "Fb": 0.001425997371949759,
+   "Nmse": 0.06195993895011773,
+   "Nad": 0.10096611025212288,
+   "Fac2": 0.9230769230769231,
+   "HitRate": 0.7692307692307693,
+   "Mg": 0.9999821486420202,
+   "Vg": 1.1003012701534274,
+   "GeometricPairs": 13,
+   "R": 0.754476788924529
+  },
+  "h20.wind_tunnel.wd337.5/vs.vector": {
+   "Count": 13,
+   "MeanObserved": 0.3545384615384615,
+   "MeanPredicted": 0.3217140434497861,
+   "Fb": 0.09707740184783749,
+   "Nmse": 0.08381237965746188,
+   "Nad": 0.12116818614426572,
+   "Fac2": 0.9230769230769231,
+   "HitRate": 0.6153846153846154,
+   "Mg": 1.1316340713483724,
+   "Vg": 1.1481200824038318,
+   "GeometricPairs": 13,
+   "R": 0.7512739586827386
+  },
+  "h5.wind_tunnel.wd337.5/vs.scalar": {
+   "Count": 7,
+   "MeanObserved": 0.21757142857142858,
+   "MeanPredicted": 0.21459253437568643,
+   "Fb": 0.013785944461577835,
+   "Nmse": 0.041928280770202817,
+   "Nad": 0.0758790674676687,
+   "Fac2": 1.0,
+   "HitRate": 0.7142857142857143,
+   "Mg": 0.9742425234491742,
+   "Vg": 1.0481333383266282,
+   "GeometricPairs": 7,
+   "R": 0.9538933133337408
+  },
+  "h5.wind_tunnel.wd337.5/vs.vector": {
+   "Count": 7,
+   "MeanObserved": 0.21757142857142858,
+   "MeanPredicted": 0.1792795858889594,
+   "Fb": 0.1929784291192297,
+   "Nmse": 0.10239315466330065,
+   "Nad": 0.12357597575978892,
+   "Fac2": 0.8571428571428571,
+   "HitRate": 0.7142857142857143,
+   "Mg": 1.3172637818028714,
+   "Vg": 1.27727292389654,
+   "GeometricPairs": 7,
+   "R": 0.9356813790303156
+  }
+ },
+ "coverage": {
+  "default.field.wd337.5/vs.scalar": {
+   "scored": 13,
+   "measured": 13
+  },
+  "default.field.wd337.5/vs.vector": {
+   "scored": 13,
+   "measured": 13
+  },
+  "default.wind_tunnel.wd337.5/vs.scalar": {
+   "scored": 13,
+   "measured": 13
+  },
+  "default.wind_tunnel.wd337.5/vs.vector": {
+   "scored": 13,
+   "measured": 13
+  },
+  "h20.wind_tunnel.wd337.5/vs.scalar": {
+   "scored": 13,
+   "measured": 13
+  },
+  "h20.wind_tunnel.wd337.5/vs.vector": {
+   "scored": 13,
+   "measured": 13
+  },
+  "h5.wind_tunnel.wd337.5/vs.scalar": {
+   "scored": 7,
+   "measured": 7
+  },
+  "h5.wind_tunnel.wd337.5/vs.vector": {
+   "scored": 7,
+   "measured": 7
+  }
+ }
+}
